@@ -99,8 +99,9 @@
     </reputations>
     <extrainfo>Species trait: Quills rank 4 with fast progression.</extrainfo>
     <extrainfo>Species trait: Heightened Quickness rank 2 with medium progression.</extrainfo>
-    <!--extrainfo>Species trait: Muzzle with slow progression.</extrainfo-->
-    <extrainfo>Species trait: Muzzle, Claws, Tail.</extrainfo>
+    <extrainfo>Species trait: Muzzle with advancements only.</extrainfo>
+	<extrainfo>Species trait: Claws with advancements only.</extrainfo>
+    <extrainfo>Species trait: Tail.</extrainfo>
     <extrainfo>6 mutation points</extrainfo>
     <extrainfo>+2 Agility</extrainfo>
     <extrainfo>Agility-tilted, Strength-less attribute progression.</extrainfo>
