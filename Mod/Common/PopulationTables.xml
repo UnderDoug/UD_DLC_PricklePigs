@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<populations Encoding="utf-8">
+  <!-- 
+
+  Loot additions
+
+  -->
+  <population Name="UD Prickle Pig Equipment Broad">
+    <group Name="Items" Style="pickeach">
+      <object Blueprint="UD Gold Ring" Number="1-2" />
+      <table Name="DynamicInheritsTable:LightSource" Chance="25" Number="1" />
+      <table Name="UD Dynamic Head Equipment By Tier" Chance="35" Number="1" />
+      <table Name="DynamicInheritsTable:BaseCloak:Tier{ownertier}" Chance="35" Number="1" />
+      <table Name="DynamicObjectsTable:ToolsNotPhylacery:Tier{ownertier}" Chance="35" Number="1" />
+      <table Name="Junk {ownertier}" Chance="5,5,5,5,5,5" />
+    </group>
+  </population>
+  
+  <population Name="UD Prickle Pig Equipment Cestus">
+    <group Name="Items" Style="pickone">
+      <table Name="DynamicInheritsTable:BaseCestus:Tier{ownertier}" Weight="40" Number="2" />
+      <table Name="DynamicInheritsTable:BaseCestus:Tier{ownertier}" Weight="10" Number="2" Hint="SetBonusModChance:30" />
+      <table Name="DynamicInheritsTable:BaseCestus:Tier{ownertier}" Weight="1" Number="2" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+    </group>
+  </population>
+  
+  <population Name="UD Prickle Pig Equipment Broad With Cestus">
+    <group Name="Items" Style="pickeach">
+      <table Name="UD Prickle Pig Equipment Broad" />
+      <table Name="UD Prickle Pig Equipment Cestus" />
+    </group>
+  </population>
+
+  <population Name="UD Dynamic Head Equipment By Tier">
+    <group Name="Items" Style="pickone">
+      <table Weight="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier}" Number="1" />
+      <table Weight="3" Name="DynamicInheritsTable:BaseHat:Tier{ownertier}" Number="1" />
+    </group>
+  </population>
+
+  <!-- 
+
+  Encounter changes
+
+  -->
+  <population Name="LairOwners_Saltdunes" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <table Name="DynamicObjectsTable:PricklePigs" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_Saltmarsh" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <table Name="DynamicObjectsTable:PricklePigs" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_Hills" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <table Name="DynamicObjectsTable:PricklePigs" Weight="2" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_TheSpindle" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <object Blueprint="UD Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_Flowerfields" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <table Name="DynamicObjectsTable:PricklePigs" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_Jungle" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <table Name="DynamicObjectsTable:PricklePigs" Weight="2" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_DeepJungle" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <object Blueprint="UD Burrowing Prickle Pig" />
+      <object Blueprint="UD Dark Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_Ruins" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <object Blueprint="UD Prickle Pig" />
+      <object Blueprint="UD Burrowing Prickle Pig" />
+      <object Blueprint="UD Dark Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_BaroqueRuins" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <object Blueprint="UD Burrowing Prickle Pig" />
+      <object Blueprint="UD Dark Prickle Pig" />
+      <object Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="LairOwners_PalladiumReef" Load="Merge">
+    <group Name="Options" Style="pickone" Load="Merge">
+      <object Blueprint="UD Dark Prickle Pig" />
+      <object Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="CryptCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Chance="100,25" Number="1" Blueprint="UD Burrowing Prickle Pig" />
+      <object Weight="1" Number="2-5" Blueprint="UD Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="RuinsZoneGlobals-Creatures" Load="Merge">
+    <object Chance="5" Number="1-3" Blueprint="UD Prickle Pig" />
+    <object Chance="8" Number="1-2" Blueprint="UD Burrowing Prickle Pig" />
+    <object Chance="2" Number="1-2" Blueprint="UD Dark Prickle Pig" />
+    <object Chance="1" Number="1" Blueprint="UD Metal Prickle Pig" />
+    <object Chance="1" Number="1" Blueprint="UD Super Prickle Pig" />
+  </population>
+
+  <population Name="RuinsPerSector" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <table Weight="150" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="150" Number="1" Name="UD Fighting Prickle Pigs" />
+      <group Weight="150" Name="Combined Prickle Pig Encounters" Style="pickeach">
+        <table Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+        <table Number="1" Name="UD Fighting Prickle Pigs" />
+        <object Chance="50" Number="1" Blueprint="UD Metal Prickle Pig" />
+      </group>
+      <object Weight="25" Number="1" Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="BaroqueRuinsZoneGlobals-Creatures" Load="Merge">
+    <object Chance="5" Number="2-4" Blueprint="UD Prickle Pig" />
+    <object Chance="8" Number="2-3" Blueprint="UD Burrowing Prickle Pig" />
+    <object Chance="2" Number="1-2" Blueprint="UD Dark Prickle Pig" />
+    <object Chance="1" Number="1" Blueprint="UD Metal Prickle Pig" />
+  </population>
+
+  <population Name="BaroqueRuinsPerSector" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <group Weight="500" Name="Combined Prickle Pig Encounters" Style="pickeach">
+        <object Chance="50" Number="1-3" Blueprint="UD Prickle Pig" />
+        <table Chance="50,25" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+        <table Number="1" Name="UD Fighting Prickle Pigs" />
+        <object Chance="1" Number="1" Blueprint="UD Metal Prickle Pig" />
+      </group>
+    </group>
+  </population>
+
+  <population Name="CommonOddEncounters" Load="Merge">
+    <group Name="Types" Load="Merge">
+      <group Weight="100" Name="Combined Prickle Pig Encounters" Style="pickeach">
+        <table Chance="100,25" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+        <table Number="1" Name="UD Fighting Prickle Pigs" />
+        <object Chance="10" Number="1" Blueprint="UD Metal Prickle Pig" />
+      </group>
+    </group>
+  </population>
+
+  <population Name="FlowerFieldsPopulation" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Chance="10" Number="1-2" Blueprint="UD Prickle Pig" />
+      <table Weight="5" Number="1-3" Name="DynamicInheritsTable:Base_UD_PricklePig:Tier{zonetier}" />
+    </group>
+  </population>
+
+  <population Name="DesertCanyonCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Chance="10" Number="1-2" Blueprint="UD Prickle Pig" />
+      <table Weight="5" Number="1-3" Name="DynamicInheritsTable:Base_UD_PricklePig:Tier{zonetier}" />
+    </group>
+  </population>
+
+  <population Name="SaltDuneCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <group Name="Prickle Pigs" Style="pickeach" Weight="5" >
+        <object Number="1-2" Blueprint="UD Prickle Pig" />
+        <table Chance="1" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      </group>
+    </group>
+  </population>
+
+  <population Name="HillCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="1-2" Blueprint="UD Prickle Pig" />
+      <table Weight="1" Number="1-2" Name="DynamicInheritsTable:Base_UD_PricklePig:Tier{zonetier}" />
+    </group>
+  </population>
+
+  <population Name="MountainCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="1-2" Blueprint="UD Prickle Pig" />
+      <table Weight="1" Number="1-2" Name="DynamicInheritsTable:Base_UD_PricklePig:Tier{zonetier}" />
+    </group>
+  </population>
+
+  <population Name="FlowerfieldCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1-2" Blueprint="UD Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="JungleCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1-2" Blueprint="UD Prickle Pig" />
+      <object Weight="1" Number="1" Blueprint="UD Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="BananaGroveCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1-3" Blueprint="UD Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier2CaveCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1" Blueprint="UD Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier5CaveCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="2-3" Blueprint="UD Prickle Pig" />
+      <object Weight="5" Number="1" Blueprint="UD Burrowing Prickle Pig" />
+      <object Weight="1" Number="1" Blueprint="UD Dark Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier3CavePopulation" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="1-2" Blueprint="UD Prickle Pig" />
+      <object Weight="1" Number="1" Blueprint="UD Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier4CavePopulation" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="2-4" Blueprint="UD Prickle Pig" />
+      <object Weight="10" Number="1-2" Blueprint="UD Burrowing Prickle Pig" />
+      <table Weight="1" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+    </group>
+  </population>
+
+  <population Name="Tier6CavePopulation" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1-2" Blueprint="UD Burrowing Prickle Pig" />
+      <object Weight="5" Number="1" Blueprint="UD Dark Prickle Pig" />
+      <table Weight="4" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="1" Chance="100,25" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="1" Number="1" Name="UD Fighting Prickle Pigs" />
+    </group>
+  </population>
+
+  <population Name="Tier7CavePopulation" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1" Blueprint="UD Dark Prickle Pig" />
+      <table Weight="9" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="1" Chance="100,25" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="4" Number="1" Name="UD Fighting Prickle Pigs" />
+      <table Weight="1" Chance="100,25" Number="1" Name="UD Fighting Prickle Pigs" />
+      <object Weight="10" Number="1" Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier8CavePopulation" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <table Weight="1" Number="1" Name="UD Metal Prickle Pig Slaughter" />
+    </group>
+  </population>
+
+  <population Name="Tier1RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="1-2" Blueprint="UD Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier2RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="1-3" Blueprint="UD Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier3RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="1-4" Blueprint="UD Prickle Pig" />
+      <object Weight="1" Number="1" Blueprint="UD Burrowing Prickle Pig" />
+      <object Weight="1" Number="1" Blueprint="UD Super Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier4RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="2-4" Blueprint="UD Prickle Pig" />
+      <object Weight="10" Number="1-2" Blueprint="UD Burrowing Prickle Pig" />
+      <object Weight="2" Number="1" Blueprint="UD Super Burrowing Prickle Pig" />
+      <table Weight="1" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <object Weight="1" Number="1" Blueprint="UD Super Leader Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier5RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1-3" Blueprint="UD Burrowing Prickle Pig" />
+      <table Weight="10" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <object Weight="10" Number="1" Blueprint="UD Super Leader Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier6RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1-3" Blueprint="UD Burrowing Prickle Pig" />
+      <table Weight="10" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+    </group>
+  </population>
+
+  <population Name="Tier7RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1" Blueprint="UD Dark Prickle Pig" />
+      <table Weight="9" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="1" Chance="100,25" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="4" Number="1" Name="UD Fighting Prickle Pigs" />
+      <table Weight="1" Chance="100,25" Number="1" Name="UD Fighting Prickle Pigs" />
+    </group>
+  </population>
+
+  <population Name="Tier7RuinsRobots" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="10" Number="1" Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier8RuinsCreatures" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="2-3" Blueprint="UD Dark Prickle Pig" />
+      <table Weight="10" Number="1-2" Name="UD Prickle Pig Relic Hunting Party" />
+      <table Weight="5" Number="1-2" Name="UD Fighting Prickle Pigs" />
+      <object Weight="10" Number="1-2" Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier8RuinsRobots" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <object Weight="5" Number="1" Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="Tier4BossEncounter" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <table Weight="4" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+      <object Weight="4" Number="1" Blueprint="UD Super Leader Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <!--population Name="Tier5BossEncounter" Load="Merge">
+    <group Name="Creatures" Load="Merge">
+      <table Weight="4" Number="1" Name="UD Fighting Prickle Pigs" />
+      <table Weight="4" Number="1" Name="UD Templar Bloodhound Party" />
+    </group>
+  </population>
+
+  <population Name="Tier8BossEncounter" Load="Merge">
+    <table Chance="0" Number="0" Name="Tier5BossEncounter" Load="Merge" />
+    <group Name="Creatures" Style="pickone" Load="Merge">
+      <table Weight="10" Name="Tier5BossEncounter" />
+      <table Weight="5" Number="1" Name="UD Metal Prickle Pig Slaughter" />
+      <table Weight="5" Number="1" Name="UD Templar Bloodhound Party" />
+      <table Weight="2" Number="1" Name="UD Templar Bloodhound Party Major" />
+    </group>
+  </population-->
+
+  <population Name="Aleksh_DeepCaves" Load="Merge">
+    <object Chance="1" Number="1" Blueprint="UD Super Leader Burrowing Prickle Pig" />
+    <object Chance="1" Number="1" Blueprint="UD Metal Prickle Pig" />
+    <table Chance="1" Number="0-1" Name="UD Metal Prickle Pig Slaughter" />
+  </population>
+
+  <!-- 
+
+  Encounter additions
+
+  -->
+
+  <population Name="UD Prickle Pig Leader">
+    <group Name="Contents" Style="pickone">
+      <object Number="1" Weight="95" Blueprint="UD Burrowing Prickle Pig" />
+      <object Number="1" Weight="4" Blueprint="UD Super Prickle Pig" />
+      <object Number="1" Weight="1" Blueprint="UD Super Burrowing Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="UD Prickle Pig Villain">
+    <group Name="Contents" Style="pickone">
+      <object Number="1" Weight="95" Blueprint="UD Dark Prickle Pig" />
+      <object Number="1" Weight="4" Blueprint="UD Super Dark Prickle Pig" />
+      <object Number="1" Weight="1" Blueprint="UD Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="UD Prickle Pig Villain Tough">
+    <group Name="Contents" Style="pickone">
+      <object Number="1" Weight="95" Blueprint="UD Metal Prickle Pig" />
+      <object Number="1" Weight="4" Blueprint="UD Super Dark Prickle Pig" />
+      <object Number="1" Weight="1" Blueprint="UD Super Metal Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="UD Prickle Pig Relic Hunters">
+    <group Name="Contents" Style="pickeach">
+      <object Number="0-1" Blueprint="UD Burrowing Prickle Pig" />
+      <object Number="2d2-2" Blueprint="UD Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="UD Prickle Pig Relic Hunters With Leader">
+    <group Name="Contents" Style="pickeach">
+      <table Number="1" Name="UD Prickle Pig Leader" />
+      <table Number="1" Name="UD Prickle Pig Relic Hunters" />
+    </group>
+  </population>
+
+  <population Name="UD Prickle Pig Relic Hunting Party">
+    <group Name="Contents" Style="pickeach">
+      <table Number="2-4" Name="UD Prickle Pig Relic Hunters With Leader" />
+      <table Number="2-4" Name="Scrap {zonetier}" Hint="AdjacentToEndsWith:Prickle Pig" />
+      <object Number="6-9" Blueprint="Garbage" Hint="AdjacentToEndsWith:Prickle Pig" />
+      <table Chance="50,10" Number="1" Name="Gemstones" />
+    </group>
+  </population>
+
+  <population Name="UD Fighting Prickle Pigs">
+    <group Name="Contents" Style="pickeach">
+      <table Number="1" Name="UD Prickle Pig Leader" />
+      <object Number="1" Blueprint="UD Burrowing Prickle Pig" />
+      <object Number="1-2" Blueprint="UD Prickle Pig" />
+      <table Number="1" Name="UD Prickle Pig Villain" />
+      <object Number="6-9" Blueprint="Garbage" Hint="AdjacentToEndsWith:Prickle Pig" />
+      <table Chance="10" Number="1" Name="DynamicObjectsTable:Corpses:Tier{zonetier}" Hint="AdjacentToEndsWith:Dark Prickle Pig" />
+      <object Chance="50" Number="1-3" Blueprint="Bloodsplatter" Hint="AdjacentToEndsWith:Dark Prickle Pig" />
+    </group>
+  </population>
+
+  <population Name="UD Metal Prickle Pig Slaughter">
+    <group Name="Contents" Style="pickeach">
+      <table Number="1" Name="UD Prickle Pig Villain Tough" />
+      <table Number="1" Name="UD Prickle Pig Leader" />
+      <object Number="0-1" Blueprint="UD Burrowing Prickle Pig" />
+      <object Number="1-3" Blueprint="UD Prickle Pig" />
+      <object Number="6-9" Blueprint="Garbage" Hint="AdjacentToEndsWith:Prickle Pig" />
+      <object Number="2-5" Name="UD Prickle Pig Corpse"  Hint="AdjacentToEndsWith:Metal Prickle Pig" />
+      <object Number="1-3" Blueprint="Bloodsplatter" Hint="AdjacentToEndsWith:Corpse" />
+    </group>
+  </population>
+</populations>

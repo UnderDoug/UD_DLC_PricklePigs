@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<populations Encoding="utf-8">
+  
+  <population Name="Origin_WildsCohort_MutatedUDPricklePig">
+    <group Name="Content" Style="pickeach">
+      <object Blueprint="UD Prickle Pig" Number="4-7" />
+      <object Blueprint="UD Burrowing Prickle Pig" Number="1-3" />
+    </group>
+  </population>
+  
+</populations>

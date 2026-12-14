@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Encoding="utf-8">
+  <object Name="BodyMutated_UD_PricklePig" Inherits="Base_UD_PricklePig">
+    <mixin Name="BaseBody" Load="Replace" />
+    <tag Name="BodyDisplayName" Value="Prickle Pig" />
+  </object>
+</objects>

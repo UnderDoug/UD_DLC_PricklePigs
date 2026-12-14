@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<conversations Encoding="utf-8">
+  <!-- Prickle Pigs -->
+  <conversation ID="UD Prickle Pigs Base">
+    <node ID="Start">
+      <text>Gotta go fast!</text>
+      <choice GotoID="End">Live and drink.</choice>
+    </node>
+  </conversation>
+  
+  <conversation ID="UD Prickle Pigs" Inherits="UD Prickle Pigs Base">
+    <node ID="Start">
+      <text>Gotta go fast!</text>
+      <text>No time for a lengthy chat!</text>
+      <text>Do you have any idea how fast I truly am?</text>
+      <text>Still fast!</text>
+    </node>
+  </conversation>
+  
+  <conversation ID="UD Burrowing Prickle Pigs" Inherits="UD Prickle Pigs Base">
+    <node ID="Start">
+      <text>Gotta go fast!</text>
+      <text>Looking for relics!</text>
+      <text>Looking for a good fight!</text>
+      <text>Seen any shiny gems?</text>
+    </node>
+  </conversation>
+  
+  <conversation ID="UD Dark Prickle Pigs" Inherits="UD Prickle Pigs Base">
+    <node ID="Start">
+      <text>Gotta go fast!</text>
+      <text>Psssh... maybe you {{Y|should}} take it personnel.</text>
+      <text>Out of my way, you're too slow!</text>
+      <text>Those gems are mine...</text>
+    </node>
+  </conversation>
+  
+  <conversation ID="UD Metal Prickle Pigs" Inherits="UD Prickle Pigs Base">
+    <node ID="Start">
+      <text>
+      {{C|TARGET:}} =object.name=
+      {{C|STATUS: acknowledged}}
+      
+      {{C|OPERATION: awaiting additional input...}}
+      </text>
+      <text>
+      {{C|TARGET: self}}
+      {{C|STATUS: insufficient_velocity}}
+      
+      {{C|OPERATION: awaiting additional input...}}
+      </text>
+      <text>
+      {{C|TARGET:}} =object.name=
+      {{C|[ERROR: MISSING HEX VALUE]: defer_reboot}}
+      
+      {{C|OPERATION: awaiting additional input...}}
+      </text>
+    </node>
+  </conversation>
+  
+</conversations>

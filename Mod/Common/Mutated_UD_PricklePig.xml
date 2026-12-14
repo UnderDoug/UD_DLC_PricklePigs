@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<genotypes Encoding="utf-8">
+  <genotype Name="Mutated UD Prickle Pig" MutationPoints="6" StatPoints="44" AllowedMutationCategories="*" RandomWeight="10"
+            DisplayName="Mutated Prickle Pig" Class="Mutated_UD_PricklePig" BodyObject="BodyMutated_UD_PricklePig" Species="prickle pig" IsMutant="true">
+    <category>Mutated Animal</category>
+    <icon>
+      <tile>Creatures/Prickle_Pig_INV.png</tile>
+      <foreground>w</foreground>
+      <detail>B</detail>
+    </icon>
+    <originCategory Name="Standard" />
+    <origin Name="WildsHills" />
+    <origin Name="WildsDesertCanyon" />
+    <origin Name="Wilds_UD_Ruins" />
+    <subtypes Name="Animal Callings" Title="Animal Ballings">
+      <subtype Name="Escaped Pet" Foreground="w" DetailColor="B" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Wild Animal" Foreground="K" DetailColor="r" Tile="Creatures/Prickle_Pig_Shadow.png" >
+        <origin Name="WildsHills" />
+        <origin Name="WildsDesertCanyon" />
+        <origin Name="Wilds_UD_Ruins" />
+      </subtype>
+    </subtypes>
+    <subtypes Name="Callings" Title="Humanoid Ballings" Native="false">
+      <subtype Name="Apostle" Foreground="K" DetailColor="m" DisplayName="Scion" Tile="Creatures/Prickle_Pig_Shadow.png" />
+      <subtype Name="Arconaut" Foreground="w" DetailColor="b" DisplayName="Relic Hunter" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Greybeard" Foreground="w" DetailColor="y" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Gunslinger" Foreground="K" DetailColor="w" Tile="Creatures/Prickle_Pig_Shadow.png" />
+      <subtype Name="Marauder" Foreground="K" DetailColor="r" DisplayName="Imposter" Tile="Creatures/Prickle_Pig_Shadow.png" />
+      <subtype Name="Pilgrim" Foreground="w" DetailColor="C" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Nomad" Foreground="w" DetailColor="W" DisplayName="Roamer" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Scholar" Foreground="w" DetailColor="C" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Tinker" Foreground="C" DetailColor="b" DisplayName="Turn-Coat" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Warden" Foreground="w" DetailColor="B" DisplayName="Defender" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Water Merchant" Foreground="K" DetailColor="B" Tile="Creatures/Prickle_Pig_Shadow.png" />
+      <subtype Name="Watervine Farmer" Foreground="w" DetailColor="g" Tile="Creatures/Prickle_Pig_INV.png" />
+    </subtypes>
+    <progression>
+      <unit Name="Start" Level="1">
+        <stat Name="MS" Value="10" />
+      </unit>
+      <unit Name="Base" Level="2" Recur="1">
+        <stat Name="HP" Value="1-4" />
+        <stat Name="SP" Value="50" />
+      </unit>
+      <unit Name="Mutation Point" Level="2" Recur="1" Schedule="1,1,0,1">
+        <stat Name="MP" Value="1" />
+      </unit>
+      <unit Name="Attribute Point" Level="3" Recur="6">
+        <stat Name="AP" Value="1" />
+      </unit>
+      <unit Name="Attribute Bonus" Level="6" Recur="6">
+        <stat Name="Agility" Value="2" />
+        <stat Name="Toughness" Value="1" />
+        <stat Name="Intelligence" Value="1" />
+        <stat Name="Willpower" Value="1" />
+        <stat Name="Ego" Value="1" />
+      </unit>
+      <unit Name="Inherent Mutate Quills" Level="4" Recur="4" Schedule="1">
+        <mutation Name="Quills" Level="1" />
+      </unit>
+      <unit Name="Inherent Mutate Heightened Quickness" Level="4" Recur="4" Schedule="0,1,1">
+        <mutation Name="Heightened Quickness" Level="1" />
+      </unit>
+      <unit Name="Inherent Mutate Muzzle" Level="0">
+        <mutation Name="Muzzle" Level="1" />
+      </unit>
+      <unit Name="Inherent Mutate Claws" Level="0">
+        <mutation Name="Claws" Level="1" />
+      </unit>
+      <unit Name="Species Advance" Level="4" Recur="4">
+        <command Name="SpeciesAdvance">
+          <property Name="Amount" Value="1" />
+        </command>
+      </unit>
+      <unit Name="Rapid Advance" Level="5" Recur="10">
+        <command Name="RapidAdvance">
+          <property Name="Amount" Value="3" />
+        </command>
+      </unit>
+    </progression>
+    <mutation Name="Quills" Level="1" Inherent="3" Force="true" />
+    <mutation Name="Heightened Quickness" Level="1" Inherent="1" Force="true" />
+    <mutation Name="Muzzle" Variant="Muzzle" />
+		<mutation Name="Claws" Variant="SharpClaws Claw" />
+		<mutation Name="Tail" Variant="Tail Small" />
+    <stat Name="Strength" Minimum="10" Maximum="24" />
+    <stat Name="Agility" Base="10" Minimum="20" Maximum="24" Bonus="2" />
+    <stat Name="Toughness" Minimum="10" Maximum="24" />
+    <stat Name="Intelligence" Minimum="10" Maximum="24" />
+    <stat Name="Willpower" Minimum="10" Maximum="24" />
+    <stat Name="Ego" Minimum="10" Maximum="24" />
+    <skills>
+      <skill Name="Survival_Scrounge" />
+      <skill Name="Tactics_Run" />
+    </skills>
+    <reputations Set="MutatedAnimal" Operation="Assign">
+      <reputation With="Swine" Value="50" />
+      <reputation With="UD_PricklePigs" Value="350" />
+    </reputations>
+    <extrainfo>Species trait: Quills rank 4 with fast progression.</extrainfo>
+    <extrainfo>Species trait: Heightened Quickness rank 2 with medium progression.</extrainfo>
+    <!--extrainfo>Species trait: Muzzle with slow progression.</extrainfo-->
+    <extrainfo>Species trait: Muzzle, Claws, Tail.</extrainfo>
+    <extrainfo>6 mutation points</extrainfo>
+    <extrainfo>+2 Agility</extrainfo>
+    <extrainfo>Agility-tilted, Strength-less attribute progression.</extrainfo>
+    <extrainfo>+10 movespeed</extrainfo>
+    <extrainfo>Starts with 2 Gold Rings</extrainfo>
+    <properties>
+      <property Name="StartWithGoldRings">2</property>
+    </properties>
+  </genotype>
+</genotypes>

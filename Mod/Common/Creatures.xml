@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects Encoding="utf-8">
+	<!-- 
+		Prickle-Pigs
+	-->
+	<object Name="Base_UD_PricklePig" Inherits="BaseAnimal">
+		<!-- TileColor is white pixels, DetailColor is black pixels -->
+		<part Name="Render" DisplayName="[Prickle Pig]"
+          RenderString="x" Tile="Creatures/Prickle_Pig.png" 
+          ColorString="&amp;B" TileColor="&amp;B" DetailColor="w" />
+		<part Name="Physics" Weight="80" />
+		<part Name="Brain" Hostile="false" Wanders="true" Factions="UD_PricklePigs-100" />
+		<part Name="Body" Anatomy="Quadruped" />
+		<part Name="Description" Short="A small trembling spheroid =verb:tumble:afterpronoun= unimpeded by friction through =pronouns.possessive= surroundings. Easily misconstrued for fear, =pronouns.possessive= incessant vibration indicates an other simple fact: =pronouns.Subjective==verb:'ve:afterpronoun= gotta go {{B|fast}}." />
+		<part Name="Corpse" CorpseChance="80" CorpseBlueprint="UD Prickle Pig Corpse" />
+		<stat Name="Hitpoints" sValue="5,2d4,(t-1)d10,(v)" />
+		<stat Name="Level" Value="8" />
+		<stat Name="Speed" Value="110" />
+		<part Name="Swarmer" />
+		<tag Name="Prickle Pig" />
+		<tag Name="Species" Value="prickle pig" />
+		<tag Name="SpeciesOverride" Value="ud prickle pig" />
+		<!--tag Name="Genotype" Value="Prickle Pig" /-->
+		<tag Name="Class" Value="prickle pig" />
+		<tag Name="Culture" Value="Prickle Pig" />
+		<tag Name="HeroNameTitleWiseDescriptor" Value="Knowledgeable,Learned,Experienced,Well-Travelled,Speedy,Quick,Fast,Blurry" />
+		<tag Name="HeroNameTitleMayorSyn" Value="prickle-sultan,prickle-monarch,prickle-mayor,prickle-elder" />
+		<tag Name="HeroNameTitleMayorSynCap" Value="Prickle-Sultan,Prickle-Monarch,Prickle-Mayor,Prickle-Elder" />
+		<tag Name="HeroNameColor" Value="W" />
+		<tag Name="HeroColorString" Value="&amp;W" />
+		<tag Name="HeroTileColor" Value="&amp;W" />
+		<tag Name="HeroDetailColor" Value="same" />
+		<tag Name="HeroHPBoost" Value="2" />
+		<tag Name="HeroAgiBoost" Value="2" />
+		<tag Name="HeroTouBoost" Value="2" />
+		<tag Name="SecretAdjectives" Value="prickle pig" />
+		<tag Name="LairName" Value="base of operations" />
+		<tag Name="LairNameContext" Value="=subject.refname:long:withTitles:LairName|strip=" />
+		<tag Name="LairPulldownMessage" Value="You discover a hidden base of operations. Do you want to investigate?" />
+		<tag Name="LairDiscoveredMessage" Value="You discover =subject.refname:long:withTitles|strip= relic hunting =subject.lairName|strip=." />
+		<tag Name="LairAmbientBed" Value="Sounds/Ambiences/amb_creature_pig" />
+		<tag Name="DeathSounds" Value="Sounds/VO/sfx_creature_animal_swine_vo_die" />
+		<tag Name="TakeDamageSound" Value="Sounds/VO/sfx_creature_animal_swine_vo_hurt"/>
+		<tag Name="AmbientIdleSound" Value="Sounds/VO/sfx_creature_animal_swine_vo_idle"/>
+		<tag Name="PunchSound" Value="Sounds/VO/sfx_creature_animal_swine_vo_attack"/>
+		<tag Name="SimpleConversation" Value="Gotta go fast!" />
+    <part Name="ConversationScript" ConversationID="UD Prickle Pigs Base" />
+		<tag Name="PetResponse" Value="=subject.T= =verb:vibrate= restlessly." />
+		<xtagTextFragments
+			Skin="prickles"
+			PoeticFeatures="odd hue,prickly fur,needle-point quills,ball-like shape,ability to go fast"
+			YounglingNoise="*mew*,*squeek*"
+			Activity="sprinting around idly,going really fast,being quick,admiring jewelry,hunting relics"
+			VillageActivity="being fast,hoarding our jewelry,looking for relics,curling into a ball and bouncing off things"
+			GuestActivity="hunting relics,running in circles,racing,curling into a ball and bouncing off things"
+			NeedsItemFor="to go fast,to help me find relics,because it would be really cool"
+			SacredThing="relics,gems,jewelry,long stretches of uninterupted grassland,a good pair of running shoes"
+			ArableLand="long stretches of uninterupted grassland"
+			ValuedOre="relics,gems,jewelry" />
+		<tag Name="PrimaryLimbType" Value="Foot" />
+		<tag Name="BaseObject" Value="*noinherit" />
+		<tag Name="ExcludeFromDynamicEncounters" Value="*noinherit" />
+	</object>
+	<object Name="UD Prickle Pig Corpse" Inherits="Pig Corpse">
+		<part Name="Render" DisplayName="prickle pig corpse" />
+		<part Name="Food" Message="What little of it there was went down rough." />
+	</object>
+  
+	<object Name="UD Prickle Pig" Inherits="Base_UD_PricklePig">
+		<!-- TileColor is white pixels, DetailColor is black pixels -->
+		<part Name="Render" DisplayName="prickle pig"
+          RenderString="x" Tile="Creatures/Prickle_Pig.png" 
+          ColorString="&amp;B" TileColor="&amp;B" DetailColor="w" />
+		<tag Name="Subtype" Value="Speed Ball" />
+		<tag Name="HeroNameTitleSubtype" Value="{{B|Speed Ball}}" />
+		<part Name="Description" Short="A small trembling spheroid =verb:tumble:afterpronoun= unimpeded by friction through =pronouns.possessive= surroundings. Easily misconstrued for fear, =pronouns.possessive= incessant vibration indicates an other simple fact: =pronouns.Subjective==verb:'ve:afterpronoun= gotta go {{B|fast}}." />
+    <mutation Entry="Quills" Level="4" />
+		<mutation Entry="Heightened Quickness" Level="4" />
+    <mutation Entry="Muzzle" Variant="Muzzle" Level="2" />
+		<mutation Entry="Claws" Variant="SharpClaws Claw" Level="2" />
+		<mutation Entry="Tail" Level="2" />
+		<part Name="UD_RollRunner" RequiresSupport="false" />
+		<part Name="AISelfPreservation" Threshold="30" />
+		<skill Name="Acrobatics" />
+		<skill Name="Acrobatics_Dodge" />
+		<skill Name="Acrobatics_Jump" />
+		<skill Name="Endurance" />
+		<skill Name="Endurance_Weathered" />
+		<skill Name="Tactics" />
+		<skill Name="Tactics_Run" />
+		<skill Name="Tactics_Hurdle" />
+		<skill Name="Tactics_Juke" />
+		<skill Name="ShortBlades" />
+		<skill Name="ShortBlades_Expertise" />
+		<tag Name="Role" Value="Skirmisher" />
+		<tag Name="customMeleeOrder" Value="abilities,defensiveAbilities,items,defensiveItems,missile" />
+    <part Name="ConversationScript" ConversationID="UD Prickle Pigs" />
+		<tag Name="SimpleConversation" Value="Gotta go fast!~No time for a lengthy chat!~Do you have any idea how fast I truly am?~Still fast!" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad With Cestus" />
+		<!--inventoryobject Blueprint="UD_PricklePig_Bite" Number="1" />
+		<inventoryobject Blueprint="UD_PricklePig_Claw" Number="4" /-->
+		<inventoryobject Blueprint="UD Red Plastifer Runners" Number="1" Chance="25" IntProperties="AlwaysEquipAsArmor:1" />
+		<inventoryobject Blueprint="Plastifer Sneakers" Number="1" Chance="25" />
+		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
+		<tag Name="DynamicObjectsTable:PricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="DynamicObjectsTable:Saltdunes_Creatures" />
+		<tag Name="DynamicObjectsTable:Saltmarsh_Creatures" />
+		<tag Name="DynamicObjectsTable:Hills_Creatures" />
+		<tag Name="DynamicObjectsTable:Flowerfields_Creatures" />
+		<tag Name="DynamicObjectsTable:Ruins_Creatures" />
+		<tag Name="DynamicObjectsTable:Ruins_Creatures:Weight" Value="2" />
+    </object>
+	<!--object Name="UD_PricklePig_Bite" Inherits="Bite">
+		<part Name="MeleeWeapon" BaseDamage="1d3+1" />
+	</object>
+	<object Name="UD_PricklePig_Claw" Inherits="NaturalWeapon">
+		<part Name="Render" DisplayName="claw" Tile="Mutations/claw-paw.png" ColorString="&amp;w" />
+		<part Name="MeleeWeapon" BaseDamage="1d3" Skill="ShortBlades" Stat="Strength" Slot="Foot" />
+		<tag Name="WeaponVariant" Value="Claw" />
+	</object-->
+
+  <object Name="UD Super Prickle Pig" Inherits="UD Prickle Pig">
+		<part Name="Uplift"
+          AdditionalBaseTemplate="BaseFactionHeroTemplate_UD_PricklePigs"
+          AdditionalSpecializationTemplate="SpecialFactionHeroTemplate_UD_PricklePigs" />
+		<removetag Name="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="DynamicObjectsTable:BananaGrove_Creatures" />
+		<tag Name="NoLibrarian" />
+		<tag Name="ExcludeFromVillagePopulations" />
+		<tag Name="AggregateWith" Value="UD Super Prickle Pig" />
+		<inventoryobject Blueprint="UD Red Plastifer Runners" Chance="100" />
+		<inventoryobject Blueprint="UD Gold Ring" Number="3d3-2" />
+  </object>
+
+  <object Name="UD Super Leader Prickle Pig" Inherits="UD Super Prickle Pig">
+		<part Name="Followers" Table="UD Prickle Pig Relic Hunters" />
+  </object>
+
+  <object Name="UD Burrowing Prickle Pig" Inherits="Base_UD_PricklePig">
+		<!-- TileColor is white pixels, DetailColor is black pixels -->
+		<part Name="Render" DisplayName="burrowing prickle pig"
+          RenderString="x" Tile="Creatures/Prickle_Pig.png" 
+          ColorString="&amp;R" TileColor="&amp;R" DetailColor="Y" />
+		<part Name="Description" Short="A small stout spheroid =verb:scratch:afterpronoun= around =pronouns.possessive= surroundings seemingly searching for something... {{G|valuable}}. Possessed of =pronouns.reflexive=, =pronouns.subjective= =verb:pay:afterpronoun= little mind to would-be threats, unless, of course, they would serve as a perfect opportunity to show off =pronouns.possessive= {{R|martial}} {{Y|prowess}}." />
+		<mutation Entry="Quills" Level="6" />
+		<mutation Entry="Heightened Quickness" Level="6" />
+		<mutation Entry="Burrowing Claws" Level="8" PathAsBurrower="true" />
+    <mutation Entry="Muzzle" Variant="Muzzle" Level="2" />
+		<mutation Entry="Claws" Variant="SharpClaws Claw" Level="2" />
+		<mutation Entry="Tail" Level="6" />
+		<part Name="UD_RollRunner" RequiresSupport="false" />
+		<part Name="AISelfPreservation" Threshold="20" />
+		<stat Name="Level" Value="16" />
+		<stat Name="Hitpoints" Value="34" />
+		<skill Name="Acrobatics" />
+		<skill Name="Acrobatics_Dodge" />
+		<skill Name="Acrobatics_Jump" />
+		<skill Name="Discipline" />
+		<skill Name="Discipline_Lionheart" />
+		<skill Name="Endurance" />
+		<skill Name="Endurance_Weathered" />
+		<skill Name="Tactics" />
+		<skill Name="Tactics_Run" />
+		<skill Name="Tactics_Hurdle" />
+		<skill Name="Tactics_Juke" />
+		<skill Name="ShortBlades" />
+		<skill Name="ShortBlades_Expertise" />
+		<tag Name="Role" Value="Tank" />
+		<tag Name="Subtype" Value="Relic Hunter" />
+		<tag Name="HeroNameTitleSubtype" Value="{{R|Relic}} {{Y|Hunter}}" />
+		<tag Name="customMeleeOrder" Value="abilities,defensiveAbilities,items,defensiveItems,missile" />
+    <part Name="ConversationScript" ConversationID="UD Burrowing Prickle Pigs" />
+		<tag Name="SimpleConversation" Value="Looking for relics!~Looking for a good fight!~Seen any shiny gems?" />
+		<xtagTextFragments
+			PoeticFeatures="odd hue,prickly fur,needle-point quills,ball-like shape,pointed knuckles"
+			Activity="burrowing around idly,climbing on things,scouting out relics,admiring jewelry,hunting relics"
+			VillageActivity="climbing things,digging holes,hoarding our jewelry,looking for relics,curling into a ball and bouncing off things"
+			GuestActivity="hunting relics,curling into a ball and bouncing off things,squaring up fighting,hosting competitions of strength"
+			NeedsItemFor="to help me find relics,because I might fight you otherwise"
+			SacredThing="relics,gems,jewelry,ruins of an ancient civilization,a good pair of climbing boots"
+			ArableLand="ruins of an ancient civilization" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
+		<!--inventoryobject Blueprint="UD_PricklePig_Bite" Number="1" />
+		<inventoryobject Blueprint="UD_PricklePig_Claw" Number="4" /-->
+		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
+		<inventoryobject Blueprint="UD Spiked Climbers" Number="1" Chance="35" IntProperties="AlwaysEquipAsArmor:1" />
+		<inventoryobject Blueprint="UD Digging Cestus" Number="2" Chance="35" IntProperties="AlwaysEquipAsArmor:1" />
+		<inventoryobject Blueprint="@Junk 6" Number="1d4-1" />
+		<tag Name="DynamicObjectsTable:PricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="DynamicObjectsTable:DesertCanyon_Creatures" />
+		<tag Name="DynamicObjectsTable:Flowerfields_Creatures" />
+		<tag Name="DynamicObjectsTable:Jungle_Creatures" />
+		<tag Name="DynamicObjectsTable:BananaGrove_Creatures" />
+		<tag Name="DynamicObjectsTable:Ruins_Creatures" />
+		<tag Name="DynamicObjectsTable:Ruins_Creatures:Weight" Value="2" />
+  </object>
+
+  <object Name="UD Super Burrowing Prickle Pig" Inherits="UD Burrowing Prickle Pig">
+		<part Name="Uplift"
+          AdditionalBaseTemplate="BaseFactionHeroTemplate_UD_PricklePigs"
+          AdditionalSpecializationTemplate="SpecialFactionHeroTemplate_UD_PricklePigs" />
+		<tag Name="DynamicObjectsTable:DeepJungle_Creatures" />
+		<removetag Name="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="NoLibrarian" />
+		<tag Name="ExcludeFromVillagePopulations" />
+		<inventoryobject Blueprint="UD Gold Ring" Number="2d3-2" />
+		<inventoryobject Blueprint="UD Spiked Climbers" Chance="100" />
+		<inventoryobject Blueprint="UD Digging Cestus" Chance="100" />
+  </object>
+
+  <object Name="UD Super Leader Burrowing Prickle Pig" Inherits="UD Super Burrowing Prickle Pig">
+		<part Name="Followers" Table="UD Prickle Pig Relic Hunters" />
+		<tag Name="AggregateWith" Value="UD Super Burrowing Prickle Pig" />
+	</object>
+
+	<object Name="UD Dark Prickle Pig" Inherits="Base_UD_PricklePig">
+		<part Name="Render" DisplayName="dark prickle pig"
+          RenderString="x" Tile="Creatures/Prickle_Pig_Shadow.png" 
+          ColorString="&amp;K" TileColor="&amp;K" DetailColor="r" />
+		<part Name="Description" Short="A small disaffected spheroid =verb:tumble:afterpronoun= unimpeded by friction through =pronouns.possessive= surroundings. Easily misconstrued for an other, {{B|bluer}} spheroid, =pronouns.subjective= =verb:are:afterpronoun=, in fact, a {{K|su{{R|p}}erior li{{R|f}}eform}}. Those blue prickle pigs aren't even good enough to be =pronouns.possessive= fakes." />
+		<mutation Entry="Quills" Level="8" />
+		<mutation Entry="Heightened Quickness" Level="10" />
+		<mutation Entry="Tail" Level="4" />
+    <mutation Entry="Muzzle" Variant="Muzzle" Level="6" />
+		<mutation Entry="Claws" Variant="SharpClaws Claw" Level="6" />
+		<mutation Entry="Temporal Fugue" Level="5" />
+		<part Name="UD_RollRunner" RequiresSupport="false" />
+		<part Name="Brain" Wanders="true" Hostile="true" Factions="UD_DarkPricklePigs-100,UD_PricklePigs-25" />
+		<stat Name="Level" Value="32" />
+		<stat Name="Hitpoints" Value="165" />
+		<removepart Name="Swarmer" />
+		<skill Name="Acrobatics" />
+		<skill Name="Acrobatics_Dodge" />
+		<skill Name="Acrobatics_Jump" />
+		<skill Name="Discipline" />
+		<skill Name="Discipline_Lionheart" />
+		<skill Name="Discipline_Conatus" />
+		<skill Name="Endurance" />
+		<skill Name="Endurance_Weathered" />
+		<skill Name="Tactics" />
+		<skill Name="Tactics_Run" />
+		<skill Name="Tactics_Hurdle" />
+		<skill Name="Tactics_Juke" />
+		<skill Name="ShortBlades" />
+		<skill Name="ShortBlades_Expertise" />
+		<tag Name="Dark Prickle Pig" />
+		<tag Name="Class" Value="dark prickle pig" />
+		<tag Name="Culture" Value="Dark Prickle Pig" />
+		<tag Name="Role" Value="Brute" />
+		<tag Name="Subtype" Value="Imposter" />
+		<tag Name="HeroNameTitleSubtype" Value="{{K|Ul{{R|t}}imate Li{{R|f}}eform}}" />
+		<tag Name="customMeleeOrder" Value="abilities,defensiveAbilities,items,defensiveItems,missile" />
+    <part Name="ConversationScript" ConversationID="UD Dark Prickle Pigs" />
+		<tag Name="SimpleConversation" Value="Psssh... maybe you {{Y|should}} take it personnel.~Out of my way, you're too slow!~Those gems are mine..." />
+		<tag Name="SecretAdjectives" Value="dark prickle pig" />
+		<tag Name="LairName" Value="hideout" />
+		<tag Name="LairNameContext" Value="=subject.refname:long:withTitles|strip= hidden =subject.lairName|strip=" />
+		<tag Name="LairPulldownMessage" Value="You discover a hidden hideout. Do you want to investigate?" />
+		<tag Name="LairDiscoveredMessage" Value="You discover =subject.refname:long:withTitles|strip= hidden =subject.lairName|strip=." />
+		<xtagTextFragments
+		PoeticFeatures="odd hue,prickly fur,needle-point quills,ball-like shape,unlimited power,air of edginess"
+		Activity="brooding around idly,going really fast,being better than others,finding and defeating imposters,hunting relics"
+		VillageActivity="brooding nearby,accusing us of being imposters,hoarding our jewelry,looking for relics,curling into a ball and bouncing off things"
+		GuestActivity="hunting relics,curling into a ball and bouncing off things,disavowing fakers"
+		NeedsItemFor="to help me find relics,because I am a superior lifeform,because I told you to"
+		SacredThing="relics,gems,jewelry,being the best,the end of that blue prickle pig"
+		ArableLand="somewhere to actually belong" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad With Cestus" />
+		<!--inventoryobject Blueprint="UD_PricklePig_Bite" Number="1" />
+		<inventoryobject Blueprint="UD_PricklePig_Claw" Number="4" /-->
+		<inventoryobject Blueprint="Rocket Runners" Number="1" IntProperties="AlwaysEquipAsArmor:1" />
+		<inventoryobject Blueprint="Plastifer Sneakers" Number="1" Chance="75" />
+		<inventoryobject Blueprint="UD Gold Ring" Number="2d3-2" />
+		<inventoryobject Blueprint="@Junk 6" Number="1d2-1" />
+		<tag Name="DynamicObjectsTable:DarkPricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="DynamicObjectsTable:DeepJungle_Creatures" />
+		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures" />
+		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures:Weight" Value="2" />
+		<tag Name="DynamicObjectsTable:PalladiumReef_Creatures" />
+		<tag Name="DynamicObjectsTable:MoonStair_Creatures" />
+  </object>
+
+  <object Name="UD Super Dark Prickle Pig" Inherits="UD Dark Prickle Pig">
+		<part Name="Uplift"
+          AdditionalBaseTemplate="BaseFactionHeroTemplate_UD_DarkPricklePigs"
+          AdditionalSpecializationTemplate="SpecialFactionHeroTemplate_UD_DarkPricklePigs" />
+		<removetag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="NoLibrarian" />
+		<tag Name="ExcludeFromVillagePopulations" />
+		<inventoryobject Blueprint="UD Gold Ring" Number="3d3-2" />
+  </object>
+
+  <object Name="UD Metal Prickle Pig" Inherits="Base_UD_PricklePig">
+		<!-- TileColor is white pixels, DetailColor is black pixels -->
+		<part Name="Render" DisplayName="prickle pig"
+          RenderString="x" Tile="Creatures/Prickle_Pig.png" 
+          ColorString="&amp;b" TileColor="&amp;b" DetailColor="C" />
+		<part Name="Description" Short="A small jittery spheroid =verb:whir:afterpronoun= unimpeded by friction through =pronouns.possessive= surroundings. Easily misconstrued for an other, {{w|fleshier}} spheroid, =pronouns.subjective= =verb:are:afterpronoun=, in fact, a {{r|{{W|m}}arv{{Y|e}}l}} of {{r|{{W|e}}ngin{{Y|e}}ering}}- Yosh! Those blue prickle pigs had better watch out, lest they find themselves equally {{c|mechanized}}." />
+		<part Name="Physics" Weight="220" />
+		<builder Name="Roboticized" ChanceOneIn="1" />
+		<tag Name="Gender" Value="neuter" />
+		<mutation Entry="Quills" Level="10" />
+		<mutation Entry="Heightened Quickness" Level="10" />
+		<intproperty Name="RapidLevel_HeightenedSpeed" Value="3" />
+    <mutation Entry="Muzzle" Variant="Muzzle" Level="10" />
+		<mutation Entry="Claws" Variant="SharpClaws Claw" Level="10" />
+		<mutation Entry="Tail" Level="4" />
+		<mutation Entry="Temporal Fugue" Level="5" />
+		<mutation Entry="Burrowing Claws" Level="5" PathAsBurrower ="true" />
+		<part Name="UD_RollRunner" RequiresSupport="false" />
+		<part Name="Brain" Wanders="true" Hostile="true" Factions="UD_DarkPricklePigs-100,Robots-50,UD_PricklePigs-10" />
+		<stat Name="Strength" sValue="20,1d4,(t-1)d3" />
+		<stat Name="Agility" sValue="10,1d3,(t-1)d1" />
+		<stat Name="Toughness" sValue="20,1d4,(t-1)d3" />
+		<stat Name="Intelligence" sValue="9,1d3,(t-1)d1" />
+		<stat Name="Willpower" sValue="20,1d4,(t-1)d3" />
+		<stat Name="Ego" sValue="5,1d2,(t-1)d2-1" />
+		<stat Name="Level" Value="40" />
+		<stat Name="Hitpoints" Value="385" />
+		<removepart Name="Swarmer" />
+		<skill Name="Acrobatics" />
+		<skill Name="Acrobatics_Dodge" />
+		<skill Name="Acrobatics_Jump" />
+		<skill Name="Discipline" />
+		<skill Name="Discipline_Lionheart" />
+		<skill Name="Discipline_Conatus" />
+		<skill Name="Endurance" />
+		<skill Name="Endurance_Weathered" />
+		<skill Name="Tactics" />
+		<skill Name="Tactics_Run" />
+		<skill Name="Tactics_Hurdle" />
+		<skill Name="Tactics_Juke" />
+		<skill Name="ShortBlades" />
+		<skill Name="ShortBlades_Expertise" />
+		<tag Name="Dark Prickle Pig" />
+		<tag Name="Class" Value="dark prickle pig" />
+		<tag Name="Culture" Value="UD Metal Prickle Pig" />
+		<tag Name="Role" Value="Specialist" />
+		<tag Name="Subtype" Value="Imposter" />
+		<tag Name="HeroNameTitleSubtype" Value="{{r|{{W|M}}arv{{Y|e}}l}} of {{r|{{W|E}}ngin{{Y|e}}ering}}" />
+		<tag Name="customMeleeOrder" Value="abilities,defensiveAbilities,items,defensiveItems,missile" />
+    <part Name="ConversationScript" ConversationID="UD Metal Prickle Pigs" />
+		<tag Name="SimpleConversation" Value="{{C|TARGET:}} =object.name=\n{{C|STATUS: acknowledged}}\n\n{{C|OPERATION: awaiting additional input...}}" />
+		<tag Name="SecretAdjectives" Value="dark prickle pig" />
+		<tag Name="LairName" Value="hideout" />
+		<tag Name="LairNameContext" Value="=subject.refname:long:withTitles|strip= hidden =subject.lairName|strip=." />
+		<tag Name="LairPulldownMessage" Value="You discover a hidden hideout. Do you want to investigate?" />
+		<tag Name="LairDiscoveredMessage" Value="You discover =subject.refname:long:withTitles|strip= hidden =subject.lairName|strip=." />
+		<xtagTextFragments
+			Skin="chassis"
+			YounglingNoise="*beep*,*boop*"
+			PoeticFeatures="odd hue,angular chassis,indefatigable dedication,ball-like shape,glowing photoreceptors"
+			Activity="[ACTION: find target],[ACTION: go fast],[ACTION: persue target],[ACTION: destroy target],[ERROR: action not found]"
+			VillageActivity="acquiring targets,accusing us of being targets,destroying things,existing ominously nearby"
+			GuestActivity="[ACTION: acquiring target],[ACTION: persuing target],[ACTION: rebuild; OBJECT: unknown; STATUS: destroyed in error]"
+			NeedsItemFor="to [TARGET: acquire],to [TARGET: persue],to [DESTROY: object] it,-[ERROR: missing aquisition reason] -,-[ERROR: authentication failed] -,-[ERROR: null reference exception] -"
+			SacredThing="[STATUS: target destroyed]"
+			ArableLand="[LOCATION: current target; TARGET: unknown],[LOCATION: current target; TARGET: acquiring...]"
+			ValuedOre="[OBJECT: target]" />
+		<tag Name="DynamicObjectsTable:DarkPricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures" />
+		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures:Weight" Value="2" />
+		<tag Name="DynamicObjectsTable:PalladiumReef_Creatures" />
+		<tag Name="DynamicObjectsTable:MoonStair_Creatures" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad With Cestus" />
+		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
+		<inventoryobject Blueprint="@Junk 6" Number="1d3-1" />
+		<inventoryobject Blueprint="@Junk 7" Number="1d2-1" />
+		<!--inventoryobject Blueprint="UD_MetalPricklePig_Bite" Number="1" />
+		<inventoryobject Blueprint="UD_MetalPricklePig_Claw" Number="4" /-->
+		<inventoryobject Blueprint="UD Integrated Rocket Runners" Number="1" IntProperties="AlwaysEquipAsArmor:1" />
+  </object>
+  <!--object Name="UD_MetalPricklePig_Bite" Inherits="UD_PricklePig_Bite">
+		<part Name="Render" DisplayName="metal bite" ColorString="&amp;C" />
+		<part Name="MeleeWeapon" BaseDamage="3d3+3" />
+		<part Name="Metal" />
+  </object-->
+  <!--object Name="UD_MetalPricklePig_Claw" Inherits="NaturalWeapon">
+		<part Name="Render" DisplayName="metal claw" Tile="natural-weapon-claw.bmp" ColorString="&amp;C" />
+		<part Name="MeleeWeapon" BaseDamage="3d3+3" Skill="ShortBlades" Stat="Strength" Slot="Foot" />
+		<part Name="Metal" />
+  </object-->
+  <object Name="UD Integrated Rocket Runners" Inherits="Rocket Runners">
+		<!-- TileColor is black pixels, DetailColor is white pixels -->
+		<part Name="Render" DisplayName="{{c|in{{r|}}tegr{{W|}}{{Y|a}}ted}} {{rocket|rocket}} {{Y|runners}}"
+          TileColor="&amp;R" DetailColor="c" />
+		<part Name="ModSturdy" />
+		<part Name="NoDamage" />
+		<part Name="NoRust" />
+		<part Name="NaturalEquipment" />
+		<part Name="Metal" />
+		<part Name="Physics" Category="Natural Armor" IsReal="false" />
+		<property Name="ShowAsPhysicalFeature" Value="Much whir! Very zoom!" />
+		<tag Name="EquipmentFrameColors" Value="cRCK" />
+		<part Name="TinkerItem" Bits="0" CanDisassemble="false" CanBuild="false" />
+		<part Name="Examiner" EpistemicStatus="2" Complexity="0" />
+		<intproperty Name="Natural" Value="1" />
+		<tag Name="NoEffects" />
+		<tag Name="ExcludeFromDynamicEncounters" />
+		<tag Name="NaturalGear" />
+		<tag Name="NoDefaultBehavior" />
+		<tag Name="NoSparkingQuest" />
+		<tag Name="Mods" Value="None" />
+  </object>
+
+  <object Name="UD Super Metal Prickle Pig" Inherits="UD Metal Prickle Pig">
+    <part Name="Uplift"
+          AdditionalBaseTemplate="BaseFactionHeroTemplate_UD_DarkPricklePigs"
+          AdditionalSpecializationTemplate="SpecialFactionHeroTemplate_UD_DarkPricklePigs" />
+    <removetag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
+    <tag Name="NoLibrarian" />
+    <tag Name="ExcludeFromVillagePopulations" />
+    <inventoryobject Blueprint="UD Gold Ring" Number="3d3-2" />
+  </object>
+
+  <object Name="UD Prickle Pig Golem" Inherits="Base_UD_PricklePig">
+    <mixin Name="BaseVehicleGolem" />
+    <part Name="Render" DisplayName="prickle pig golem" RenderString="x" Tile="Creatures/golem_prickle_pig.png" />
+    <mutation Entry="Heightened Quickness" Level="10" CapOverride="10" />
+		<part Name="UD_RollRunner" RequiresSupport="false" />
+    <stat Name="Strength" Boost="-2" />
+    <stat Name="MoveSpeed" Value="120" />
+    <stat Name="Speed" Value="115" />
+    <tag Name="SpeciesOverride" Value="ud prickle pig" />
+  </object>
+
+  <object Name="UD_PricklePigs Cherub" Inherits="Base_UD_PricklePig">
+    <part Name="Render" DisplayName="prickle pig cherub"
+          RenderString="b" ColorString="&amp;Y"
+          Tile="Creatures/sibs_cherub_prickle_pig.png"
+          TileColor="" DetailColor="y" />
+    <part Name="Description" Short="" />
+    <part Name="Brain" Factions="UD_PricklePigs-100" />
+    <stat Name="Level" Value="40" />
+    <stat Name="Strength" Boost="1" />
+    <stat Name="MoveSpeed" Value="50" />
+    <stat Name="Speed" Value="100" />
+    <stat Name="AV" Value="12" />
+    <stat Name="DV" Value="6" />
+    <stat Name="Hitpoints" Value="500" />
+    <tag Name="Species" Value="prickle pig" />
+    <tag Name="AlternateCreatureType" Value="prickle pig" />
+    <mutation Entry="Quills" Level="10" />
+    <intproperty Name="RapidLevel_Quills" Value="9" />
+    <mutation Entry="Heightened Quickness" Level="10" />
+		<part Name="UD_RollRunner" RequiresSupport="false" />
+    <inventoryobject Blueprint="Cherubic Bite" Number="1" />
+    <inventoryobject Blueprint="Cherubic Claw" Number="4" />
+    <inventoryobject Blueprint="Plastifer Sneakers" />
+    <inventoryobject Blueprint="UD Gold Ring" Number="2" />
+    <inventoryobject Blueprint="UD Red Plastifer Runners" />
+    <tag Name="ExcludeFromDynamicEncounters" Value="*noinherit" />
+  </object>
+
+  <object Name="Mechanical UD_PricklePigs Cherub" Inherits="Base_UD_PricklePig">
+    <part Name="Render" DisplayName="mechanical prickle pig cherub"
+          RenderString="b" ColorString="&amp;C"
+          Tile="Creatures/sibs_cherub_prickle_pig_mechanical.png"
+          TileColor="" DetailColor="W" />
+    <part Name="Description" Short="" />
+    <part Name="Brain" Factions="UD_PricklePigs-100" />
+    <stat Name="Level" Value="31" />
+    <stat Name="Strength" Boost="1" />
+    <stat Name="MoveSpeed" Value="75" />
+    <stat Name="Speed" Value="100" />
+    <stat Name="AV" Value="12" />
+    <stat Name="DV" Value="3" />
+    <stat Name="Hitpoints" Value="300" />
+    <tag Name="Species" Value="prickle pig" />
+    <tag Name="AlternateCreatureType" Value="prickle pig" />
+    <mutation Entry="Quills" Level="10" />
+    <intproperty Name="RapidLevel_Quills" Value="6" />
+    <mutation Entry="Heightened Quickness" Level="8" />
+		<part Name="UD_RollRunner" RequiresSupport="false" />
+    <inventoryobject Blueprint="Mechanical Cherubic Bite" Number="1" />
+    <inventoryobject Blueprint="Mechanical Cherubic Claw" Number="4" />
+    <inventoryobject Blueprint="Plastifer Sneakers" Number="1" />
+    <inventoryobject Blueprint="UD Gold Ring" Number="2" />
+    <inventoryobject Blueprint="UD Red Plastifer Runners" />
+    <tag Name="ExcludeFromDynamicEncounters" Value="*noinherit" />
+  </object>
+</objects>

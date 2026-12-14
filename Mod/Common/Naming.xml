@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<naming Encoding="utf-8">
+  <namestyles>
+    <namestyle Name="UD_PricklePig" HyphenationChance="5" TwoNameChance="25" Format="TitleCase">
+      <scopes>
+        <scope Name="Main" Faction="UD_PricklePigs" Priority="100" Weight="100" Combine="false" />
+		    <scope Name="Genotype" Genotype="Mutated UD Prickle Pig" Priority="100" Combine="false" />
+        <scope Name="Species" Species="prickle pig" Priority="50" Weight="100" Combine="true" />
+        <scope Name="Culture" Culture="Prickle Pig" Priority="50" Weight="100" Combine="true" />
+      </scopes>
+      <templates>
+        <template Name="=name=" />
+      </templates>
+      <prefixes Amount="1">
+        <prefix Name="so" Weight="4" />
+        <prefix Name="soo" Weight="2" />
+        <prefix Name="knu" Weight="2" />
+        <prefix Name="ta" Weight="1" />
+        <prefix Name="tai" Weight="2" />
+        <prefix Name="sai" Weight="1" />
+        <prefix Name="sa" Weight="1" />
+        <prefix Name="su" Weight="1" />
+        <prefix Name="sou" Weight="1" />
+        <prefix Name="si" Weight="1" />
+      </prefixes>
+      <infixes Amount="2d2-2">
+        <infix Name="o" Weight="1" />
+        <infix Name="pi" Weight="1" />
+        <infix Name="no" Weight="1" />
+        <infix Name="ni" Weight="1" />
+        <infix Name="li" Weight="1" />
+      </infixes>
+      <postfixes Amount="1">
+        <postfix Name="nic" Weight="3" />
+        <postfix Name="nnic" Weight="2" />
+        <postfix Name="cle" Weight="1" />
+        <postfix Name="kle" Weight="1" />
+        <postfix Name="ckles" Weight="2" />
+        <postfix Name="kles" Weight="2" />
+        <postfix Name="ls" Weight="3" />
+        <postfix Name="ns" Weight="1" />
+        <postfix Name="ni" Weight="1" />
+        <postfix Name="my" Weight="1" />
+        <postfix Name="ver" Weight="1" />
+        <postfix Name="lver" Weight="1" />
+      </postfixes>
+    </namestyle>
+
+    <namestyle Name="UD_DarkPricklePig" HyphenationChance="5" TwoNameChance="25" Format="TitleCase">
+      <scopes>
+        <scope Name="Main" Faction="UD_DarkPricklePigs" Priority="100" Weight="100" Combine="false" />
+        <scope Name="Culture" Culture="Dark Prickle Pig" Priority="50" Weight="100" Combine="true" />
+      </scopes>
+      <templates>
+        <template Name="=name=" />
+      </templates>
+      <prefixes Amount="1">
+        <prefix Name="sha" Weight="3" />
+        <prefix Name="sho" Weight="3" />
+        <prefix Name="sa" Weight="2" />
+        <prefix Name="so" Weight="1" />
+        <prefix Name="su" Weight="2" />
+        <prefix Name="rou" Weight="1" />
+        <prefix Name="ro" Weight="1" />
+        <prefix Name="sau" Weight="1" />
+        <prefix Name="sou" Weight="1" />
+        <prefix Name="sto" Weight="1" />
+        <prefix Name="za" Weight="1" />
+        <prefix Name="zo" Weight="1" />
+      </prefixes>
+      <infixes Amount="1d2-1">
+        <infix Name="u" Weight="2" />
+        <infix Name="di" Weight="1" />
+        <infix Name="ki" Weight="1" />
+        <infix Name="do" Weight="1" />
+        <infix Name="shi" Weight="1" />
+      </infixes>
+      <postfixes Amount="1">
+        <postfix Name="dow" Weight="2" />
+        <postfix Name="do" Weight="2" />
+        <postfix Name="no" Weight="1" />
+        <postfix Name="now" Weight="1" />
+        <postfix Name="nnow" Weight="1" />
+        <postfix Name="ni" Weight="1" />
+        <postfix Name="nni" Weight="1" />
+        <postfix Name="nu" Weight="1" />
+        <postfix Name="nic" Weight="3" />
+        <postfix Name="ge" Weight="1" />
+        <postfix Name="ze" Weight="1" />
+        <postfix Name="rk" Weight="1" />
+      </postfixes>
+    </namestyle>
+
+    <namestyle Name="UD_PricklePig Hero Honorific">
+      <scopes>
+        <scope Name="Main" Type="Honorific" Special="Hero" Species="prickle pig" Priority="400" Combine="true" Chance="100" />
+        <scope Name="Culture" Type="Honorific" Special="Hero" Culture="Prickle Pig" Priority="200" Combine="true" Chance="100" />
+        <scope Name="Culture" Type="Honorific" Special="Hero" Culture="Dark Prickle Pig" Priority="200" Combine="true" Chance="100" />
+      </scopes>
+      <templates>
+        <template Name="{{W|Super}}" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="UD_PricklePig Hero Title">
+      <scopes>
+        <scope Name="Main" Type="Title" Special="Hero" Species="prickle pig" Priority="300" Combine="true" Chance="50" />
+        <scope Name="Culture" Type="Title" Special="Hero" Culture="Prickle Pig" Priority="200" Combine="true" Chance="50" />
+        <scope Name="Culture" Type="Title" Special="Hero" Culture="Dark Prickle Pig" Priority="200" Combine="true" Chance="50" />
+      </scopes>
+      <templates>
+        <template Name="the =creatureType=" />
+      </templates>
+    </namestyle>
+
+    <namestyle Name="UD_PricklePig Hero Extra Title">
+      <scopes>
+        <scope Name="Main" Type="ExtraTitle" Special="Hero" Species="prickle pig" Priority="300" Combine="true" Chance="50" />
+        <scope Name="Culture" Type="ExtraTitle" Special="Hero" Culture="Prickle Pig" Priority="200" Combine="true" Chance="50" />
+        <scope Name="Culture" Type="ExtraTitle" Special="Hero" Culture="Dark Prickle Pig" Priority="200" Combine="true" Chance="50" />
+      </scopes>
+      <templates>
+        <template Name="=subtype=" />
+      </templates>
+    </namestyle>
+    
+  </namestyles>
+</naming>
