@@ -74,19 +74,14 @@ namespace XRL.World.Parts.Genotype
             {
                 if (E.EventID == QudGameBootModule.BOOTEVENT_AFTERBOOTPLAYEROBJECT)
                 {
-                    if (StartWithGoldRings > 0 || true)
+                    if (StartWithGoldRings > 0)
                     {
                         string blueprint = "Cheap UD Gold Ring";
                         try
                         {
-                            // until the properties are working
-                            int count = StartWithGoldRings;
-                            if (StartWithGoldRings < 1)
-                                count = 2;
-
                             if (player.ReceiveObject(
                                 Blueprint: blueprint,
-                                Number: count,
+                                Number: StartWithGoldRings,
                                 AfterObjectCreated: PostprocessPlayerItem) == StartWithGoldRings)
                                 player.WantToReequip();
                         }
