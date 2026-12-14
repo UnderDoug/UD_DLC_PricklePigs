@@ -15,7 +15,7 @@ namespace XRL.World.Parts.Genotype
 {
     public class Mutated_UD_PricklePig : MutatedAnimal
     {
-        public int StartWithGoldRings => Entry.Properties.GetInteger("RoarExclamation", 0);
+        public int StartWithGoldRings => Entry.Properties.GetInteger(nameof(StartWithGoldRings), 0);
             
         public override void Initialize()
         {
