@@ -108,7 +108,7 @@
     <extrainfo>+10 movespeed</extrainfo>
     <extrainfo>Starts with 2 Gold Rings</extrainfo>
     <properties>
-      <IntProperty Name="StartWithGoldRings">2</IntProperty>
+      <IntProperty Name="StartWithGoldRings" Value="2"/>
     </properties>
   </genotype>
 </genotypes>
