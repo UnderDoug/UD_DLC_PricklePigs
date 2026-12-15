@@ -16,7 +16,7 @@ namespace XRL.World.Parts.Genotype
     public class Mutated_UD_PricklePig : MutatedAnimal
     {
         public int StartWithGoldRings => Entry.Properties.GetInteger(nameof(StartWithGoldRings), 0);
-        public bool InvertedRollerAnimation => Entry.Properties.GetBool(nameof(InvertedRollerAnimation), 0);
+        public bool InvertedRollerAnimation => Entry.Properties.GetBool(nameof(InvertedRollerAnimation));
             
         public override void Initialize()
         {
