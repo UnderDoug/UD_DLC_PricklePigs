@@ -106,7 +106,7 @@ namespace XRL.World.Parts.Genotype
         
         public override bool Render(RenderEvent E)
         {            
-            // This gives darker coloured tile colours a high enough priority to skip HP-based colouring (white)
+            // This gives tile colours a high enough priority to skip HP-based colouring (white)
             if (ParentObject.Render.TileColor is string tileColor)
                 E.ApplyColors(tileColor, 6);
                 
