@@ -8,6 +8,7 @@ namespace XRL.World.Parts
     public class UD_RollRunner : IScribedPart
     {
         protected static readonly string PRICKLE_PIG_BALL_TILE = "Creatures/Prickle_Pig_Ball_";
+        protected static readonly string PRICKLE_PIG_BALL_TILE_INV = $"{PRICKLE_PIG_BALL_TILE}INV_";
         protected static readonly string TILE_EXT = ".png";
         protected static readonly List<string> PRICKLE_PIG_BALL_TILES = new List<string>(4)
         {
@@ -15,6 +16,13 @@ namespace XRL.World.Parts
             $"{PRICKLE_PIG_BALL_TILE}2{TILE_EXT}",
             $"{PRICKLE_PIG_BALL_TILE}3{TILE_EXT}",
             $"{PRICKLE_PIG_BALL_TILE}4{TILE_EXT}",
+        };
+        protected static readonly List<string> PRICKLE_PIG_BALL_TILES_INV = new List<string>(4)
+        {
+            $"{PRICKLE_PIG_BALL_TILE_INV}1{TILE_EXT}",
+            $"{PRICKLE_PIG_BALL_TILE_INV}2{TILE_EXT}",
+            $"{PRICKLE_PIG_BALL_TILE_INV}3{TILE_EXT}",
+            $"{PRICKLE_PIG_BALL_TILE_INV}4{TILE_EXT}",
         };
         
         [NonSerialized]
@@ -25,8 +33,16 @@ namespace XRL.World.Parts
         
         public bool RequiresSupport = true;
 
-        public static string GetAnimationFrame(int Frame)
-            => PRICKLE_PIG_BALL_TILES[Math.Clamp(((int)Math.Floor(((Frame % 20) + 1)/ 4.0)), 0, 3)]
+        public int InvertedRollerAnimation;
+
+        public static int CalculateAnimationFrameNumber(int Frame)
+            => Math.Clamp((int)Math.Floor(((Frame % 20) + 1)/ 4.0), 0, 3)
+            ;
+
+        public static string GetAnimationFrame(int Frame, int InvertedRollerAnimation = 0)
+            => InvertedRollerAnimation > 0
+            ? PRICKLE_PIG_BALL_TILES[CalculateAnimationFrameNumber(Frame)]
+            : PRICKLE_PIG_BALL_TILES_INV[CalculateAnimationFrameNumber(Frame)]
             ;
             
         private static bool CheckRenderContext(RenderEvent E)
@@ -128,7 +144,7 @@ namespace XRL.World.Parts
                 && !E.Alt
                 && E.Visible
                 && CheckRenderContext(E))
-                E.Tile = GetAnimationFrame(XRL.Core.XRLCore.GetCurrentFrameAtFPS(60) + ParentObject.BaseID);
+                E.Tile = GetAnimationFrame(XRL.Core.XRLCore.GetCurrentFrameAtFPS(60) + ParentObject.BaseID, InvertedRollerAnimation);
                 
             return base.Render(E);
         }

@@ -16,16 +16,25 @@ namespace XRL.World.Parts.Genotype
     public class Mutated_UD_PricklePig : MutatedAnimal
     {
         public int StartWithGoldRings => Entry.Properties.GetInteger(nameof(StartWithGoldRings), 0);
+        public bool InvertedRollerAnimation => Entry.Properties.GetBool(nameof(InvertedRollerAnimation), 0);
             
         public override void Initialize()
         {
             base.Initialize();
-            ParentObject.RequirePart<UD_RollRunner>();
+
+            var rollRunner = ParentObject.RequirePart<UD_RollRunner>();
+            if (InvertedRollerAnimation)
+                rollRunner.InvertedRollerAnimation++;
         }
 
         public override void Remove()
         {
             base.Remove();
+
+            if (InvertedRollerAnimation
+                && ParentObject.TryGetPart(out UD_RollRunner rollRunner))
+                rollRunner.InvertedRollerAnimation--;
+
             NeedPartSupportEvent.Send(ParentObject, nameof(UD_RollRunner), this);
         }
         

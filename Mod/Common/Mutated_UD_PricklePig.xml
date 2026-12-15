@@ -109,6 +109,7 @@
     <extrainfo>Starts with 2 Gold Rings</extrainfo>
     <properties>
       <IntProperty Name="StartWithGoldRings" Value="2"/>
+      <BoolProperty Name="InvertedRollerAnimation" Value="true"/>
     </properties>
   </genotype>
 </genotypes>
