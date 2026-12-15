@@ -100,13 +100,12 @@
     </reputations>
     <extrainfo>Species trait: Quills rank 4 with fast progression.</extrainfo>
     <extrainfo>Species trait: Heightened Quickness rank 2 with medium progression.</extrainfo>
-    <extrainfo>Species trait: Muzzle with advancements only.</extrainfo>
-	<extrainfo>Species trait: Claws with advancements only.</extrainfo>
+    <extrainfo>Species trait: Muzzle and Claws with advancements only.</extrainfo>
     <extrainfo>Species trait: Tail.</extrainfo>
     <extrainfo>6 mutation points</extrainfo>
     <extrainfo>+2 Agility</extrainfo>
-    <extrainfo>Agility-tilted, Strength-less attribute progression.</extrainfo>
-    <extrainfo>+10 movespeed</extrainfo>
+    <extrainfo>Strength-less attribute progression.</extrainfo>
+    <extrainfo>+10 movespeed with progression. Do you have any idea how fast you'll truly become?</extrainfo>
     <extrainfo>Starts with 2 Gold Rings</extrainfo>
     <properties>
       <IntProperty Name="StartWithGoldRings" Value="2"/>
