@@ -62,12 +62,6 @@
       <unit Name="Inherent Mutate Heightened Quickness" Level="4" Recur="4" Schedule="0,1,1">
         <mutation Name="Heightened Quickness" Level="1" />
       </unit>
-      <unit Name="Inherent Mutate Muzzle" Level="0">
-        <mutation Name="Muzzle" Level="1" />
-      </unit>
-      <unit Name="Inherent Mutate Claws" Level="0">
-        <mutation Name="Claws" Level="1" />
-      </unit>
       <unit Name="Species Advance" Level="4" Recur="4">
         <command Name="SpeciesAdvance">
           <property Name="Amount" Value="1" />
@@ -100,8 +94,7 @@
     </reputations>
     <extrainfo>Species trait: Quills rank 4 with fast progression.</extrainfo>
     <extrainfo>Species trait: Heightened Quickness rank 2 with medium progression.</extrainfo>
-    <extrainfo>Species trait: Muzzle and Claws with advancements only.</extrainfo>
-    <extrainfo>Species trait: Tail.</extrainfo>
+    <extrainfo>Species traits: Muzzle, Claws, and Tail.</extrainfo>
     <extrainfo>6 mutation points</extrainfo>
     <extrainfo>+2 Agility</extrainfo>
     <extrainfo>Strength-less attribute progression.</extrainfo>
