@@ -106,7 +106,7 @@
     <extrainfo>+2 Agility</extrainfo>
     <extrainfo>Strength-less attribute progression.</extrainfo>
     <extrainfo>+10 movement speed with progression. Do you have any idea how {{B|fast}} you'll truly become?</extrainfo>
-    <extrainfo>Starts with 2 Gold Rings</extrainfo>
+    <extrainfo>Starts with 2 {{W|gold rings}}</extrainfo>
     <properties>
       <IntProperty Name="StartWithGoldRings" Value="2"/>
       <BoolProperty Name="InvertedRollerAnimation" Value="true"/>
