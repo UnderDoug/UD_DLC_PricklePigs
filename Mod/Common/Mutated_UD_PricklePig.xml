@@ -49,11 +49,12 @@
         <stat Name="AP" Value="1" />
       </unit>
       <unit Name="Attribute Bonus" Level="6" Recur="6">
-        <stat Name="Agility" Value="2" />
+        <stat Name="Agility" Value="1" />
         <stat Name="Toughness" Value="1" />
         <stat Name="Intelligence" Value="1" />
         <stat Name="Willpower" Value="1" />
         <stat Name="Ego" Value="1" />
+        <stat Name="MS" Value="10"/>
       </unit>
       <unit Name="Inherent Mutate Quills" Level="4" Recur="4" Schedule="1">
         <mutation Name="Quills" Level="1" />
