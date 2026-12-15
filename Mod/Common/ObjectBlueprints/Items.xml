@@ -155,7 +155,8 @@
     <part Name="ItemElements" Elements="jewels::6" />
     <part Name="Metal" />
     <tag Name="EquipSound" Value="sfx_equip_material_coin" />
-    <tag Name="Tier" Value="5" />
+    <tag Name="Tier" Value="3" />
+    <tag Name="Role" Value="Uncommon" />
     <tag Name="EquipmentFrameColors" Value="YWYW" />
     <stag Name="Precious" />
   </object>
