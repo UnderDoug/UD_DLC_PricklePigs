@@ -1,13 +1,5 @@
 using System;
-using System.Collections.Generic;
-using ConsoleLib.Console;
-using XRL;
-using XRL.Collections;
-using XRL.Rules;
-using XRL.World;
-using XRL.World.Anatomy;
-using XRL.World.Parts;
-using XRL.World.Parts.Genotype;
+
 using XRL.CharacterBuilds;
 using XRL.CharacterBuilds.Qud;
 
