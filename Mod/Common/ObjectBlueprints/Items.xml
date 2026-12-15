@@ -145,7 +145,7 @@
     <part Name="Armor" DV="3" />
     <!-- TileColor is black pixels, DetailColor is white pixels -->
     <part Name="Render" DisplayName="{{W|gold ring}}" 
-          Tile="Items/Gold_Ring.png" 
+          Tile="Items/Gold_Ring2.png" 
           RenderString="]" ColorString="&amp;W" 
           TileColor="&amp;W" DetailColor="Y" />
     <part Name="Commerce" Value="50" />
