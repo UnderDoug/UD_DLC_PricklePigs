@@ -40,7 +40,7 @@ namespace XRL.World.Parts
             ;
 
         public static string GetAnimationFrame(int Frame, int InvertedRollerAnimation = 0)
-            => InvertedRollerAnimation > 0
+            => InvertedRollerAnimation <= 0
             ? PRICKLE_PIG_BALL_TILES[CalculateAnimationFrameNumber(Frame)]
             : PRICKLE_PIG_BALL_TILES_INV[CalculateAnimationFrameNumber(Frame)]
             ;
