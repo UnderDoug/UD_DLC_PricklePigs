@@ -23,6 +23,14 @@ namespace XRL.World.Effects
                   DisableUnlost: true)
         { }
 
+        public override void Applied(GameObject Object)
+        {
+            base.Applied(Object);
+            if (Object.CurrentZone is Zone currentZone)
+                World ??= ZoneID.GetWorldID(currentZone.ZoneID);
+
+        }
+
         public override string GetDetails()
             => $"{base.GetDetails()} Must ask for directions."
             ;
@@ -35,6 +43,11 @@ namespace XRL.World.Effects
             return base.Apply(Object);
         }
 
+        public override bool WantEvent(int ID, int cascade)
+            => base.WantEvent(ID, cascade)
+            || ID == EnteredCellEvent.ID
+            ;
+
         public override bool HandleEvent(GetDisplayNameEvent E)
         {
             if (E.Object != Object
@@ -44,6 +57,15 @@ namespace XRL.World.Effects
 
             E.AddAdjective(DisplayName);
             return true;
+        }
+
+        public override bool HandleEvent(EnteredCellEvent E)
+        {
+            if (World == null
+                && Object.CurrentZone is Zone currentZone)
+                World = ZoneID.GetWorldID(currentZone.ZoneID);
+
+            return base.HandleEvent(E);
         }
     }
 }

@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <conversations Encoding="utf-8">
+  <!-- Changes -->
+  <conversation ID="BaseConversation" Load="Merge">
+    <part Name="UD_CheckAllLosts" />
+  </conversation>
+  
   <!-- Prickle Pigs -->
   <conversation ID="UD Prickle Pigs Base">
     <node ID="Start">
