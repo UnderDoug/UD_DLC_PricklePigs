@@ -111,10 +111,10 @@ namespace XRL.World.Parts
         {
             if (!BeingRemoved)
             {
-                E.AbilityName = IComponent<GameObject>._S("UD_RollRunner GetRunningBehavior Ability Name", "Roll");
-                E.Verb = IComponent<GameObject>._S("UD_RollRunner GetRunningBehavior Verb", "roll");
-                E.EffectDisplayName = IComponent<GameObject>._S("UD_RollRunner GetRunningBehavior DisplayName", "{{G|rolling}}");
-                E.EffectMessageName = IComponent<GameObject>._S("UD_RollRunner GetRunningBehavior MessageName", "rolling");
+                E.AbilityName = _S("UD_RollRunner GetRunningBehavior Ability Name", "Roll");
+                E.Verb = _S("UD_RollRunner GetRunningBehavior Verb", "roll");
+                E.EffectDisplayName = _S("UD_RollRunner GetRunningBehavior DisplayName", "{{G|rolling}}");
+                E.EffectMessageName = _S("UD_RollRunner GetRunningBehavior MessageName", "rolling");
                 E.Stats?.Set("Roll", Value: true);
             }
             return base.HandleEvent(E);
