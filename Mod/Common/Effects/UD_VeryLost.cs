@@ -46,6 +46,7 @@ namespace XRL.World.Effects
         public override bool WantEvent(int ID, int cascade)
             => base.WantEvent(ID, cascade)
             || ID == EnteredCellEvent.ID
+            || ID == CanApplyEffectEvent.ID
             ;
 
         public override bool HandleEvent(GetDisplayNameEvent E)
@@ -67,5 +68,10 @@ namespace XRL.World.Effects
 
             return base.HandleEvent(E);
         }
+
+        public override bool HandleEvent(CanApplyEffectEvent E)
+            => E.Type?.IsAssignableFrom(GetType()) is not true
+            && base.HandleEvent(E)
+            ;
     }
 }
