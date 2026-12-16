@@ -1,7 +1,3 @@
-using System;
-using System.Collections.Generic;
-
-using XRL.Formatting;
 using XRL.World.Effects;
 
 namespace XRL.World.Parts
