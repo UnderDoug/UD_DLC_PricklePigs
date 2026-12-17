@@ -96,7 +96,7 @@
 		<tag Name="customMeleeOrder" Value="abilities,defensiveAbilities,items,defensiveItems,missile" />
     <part Name="ConversationScript" ConversationID="UD Prickle Pigs" />
 		<tag Name="SimpleConversation" Value="Gotta go fast!~No time for a lengthy chat!~Do you have any idea how fast I truly am?~Still fast!" />
-		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad With Cestus" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
 		<inventoryobject Blueprint="UD Red Plastifer Runners" Number="1" Chance="25" IntProperties="AlwaysEquipAsArmor:1" />
 		<inventoryobject Blueprint="Plastifer Sneakers" Number="1" Chance="25" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
@@ -171,13 +171,12 @@
 			NeedsItemFor="to help me find relics,because I might fight you otherwise"
 			SacredThing="relics,gems,jewelry,ruins of an ancient civilization,a good pair of climbing boots"
 			ArableLand="ruins of an ancient civilization" />
-		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Burrowing" />
 		<!--inventoryobject Blueprint="UD_PricklePig_Bite" Number="1" />
 		<inventoryobject Blueprint="UD_PricklePig_Claw" Number="4" /-->
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
 		<inventoryobject Blueprint="UD Spiked Climbers" Number="1" Chance="35" IntProperties="AlwaysEquipAsArmor:1" />
 		<inventoryobject Blueprint="UD Digging Cestus" Number="2" Chance="35" IntProperties="AlwaysEquipAsArmor:1" />
-		<inventoryobject Blueprint="@Junk 6" Number="1d4-1" />
 		<tag Name="DynamicObjectsTable:PricklePigs" />
 		<tag Name="DynamicObjectsTable:MinionPricklePigs" />
 		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionPricklePigs" />
@@ -259,13 +258,10 @@
 		NeedsItemFor="to help me find relics,because I am a superior lifeform,because I told you to"
 		SacredThing="relics,gems,jewelry,being the best,the end of that blue prickle pig"
 		ArableLand="somewhere to actually belong" />
-		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad With Cestus" />
-		<!--inventoryobject Blueprint="UD_PricklePig_Bite" Number="1" />
-		<inventoryobject Blueprint="UD_PricklePig_Claw" Number="4" /-->
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
 		<inventoryobject Blueprint="Rocket Runners" Number="1" IntProperties="AlwaysEquipAsArmor:1" />
 		<inventoryobject Blueprint="Plastifer Sneakers" Number="1" Chance="75" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="2d3-2" />
-		<inventoryobject Blueprint="@Junk 6" Number="1d2-1" />
 		<tag Name="DynamicObjectsTable:DarkPricklePigs" />
 		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionDarkPricklePigs" />
 		<tag Name="DynamicObjectsTable:DeepJungle_Creatures" />
@@ -358,10 +354,8 @@
 		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures:Weight" Value="2" />
 		<tag Name="DynamicObjectsTable:PalladiumReef_Creatures" />
 		<tag Name="DynamicObjectsTable:MoonStair_Creatures" />
-		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad With Cestus" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
-		<inventoryobject Blueprint="@Junk 6" Number="1d3-1" />
-		<inventoryobject Blueprint="@Junk 7" Number="1d2-1" />
 		<inventoryobject Blueprint="UD Integrated Rocket Runners" Number="1" IntProperties="AlwaysEquipAsArmor:1" />
   </object>
   <object Name="UD Integrated Rocket Runners" Inherits="Rocket Runners">

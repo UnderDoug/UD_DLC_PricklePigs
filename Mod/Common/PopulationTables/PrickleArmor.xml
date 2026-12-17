@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<populations Encoding="utf-8">
+  <!-- Armor Alternatives -->
+  <population Name="UD_Prickle Armor 1">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Armor 1C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Armor 1R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 1C">
+    <group Name="Items" Style="pickone">
+      <object Weight="24" Number="1" Blueprint="Leather Cap" />
+      <object Weight="13" Number="1" Blueprint="Worn Burnoose" />
+      <object Weight="13" Number="1" Blueprint="Witchwood Wreath" />
+      <object Weight="13" Number="1" Blueprint="Quilted Shawl" />
+      <object Weight="13" Number="1" Blueprint="Vinewood Sap Mask" />
+      <object Weight="8" Number="1" Blueprint="Bracelet1" />
+      <object Weight="8" Number="1" Blueprint="Bracelet2" />
+      <object Weight="8" Number="1" Blueprint="Bracelet3" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 2C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 1R">
+    <group Name="Items" Style="pickone">
+      <object Weight="22" Number="1" Blueprint="Rear Parasol" />
+      <object Weight="22" Number="1" Blueprint="Iron Tail Club" />
+      <object Weight="22" Number="1" Blueprint="Knollworm Skull" />
+      <object Weight="21" Number="1" Blueprint="Blood-stained neck-ring" />
+      <object Weight="21" Number="1" Blueprint="Wide-brimmed Hat" />
+      <object Weight="10" Number="1" Blueprint="Goggles" />
+      <table Weight="3" Number="1" Name="UD_Prickle Armor 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 2">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Armor 2C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Armor 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 2C">
+    <group Name="Items" Style="pickone">
+      <object Weight="22" Number="1" Blueprint="Leather Cloak" />
+      <object Weight="22" Number="1" Blueprint="Issachari Banner" />
+      <object Weight="22" Number="1" Blueprint="Issachari Sun Veil" />
+      <table Weight="4" Number="1" Name="UD_Prickle Armor 3C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 2R">
+    <group Name="Items" Style="pickone">
+      <object Weight="17" Number="1" Blueprint="Tail Netting" />
+      <object Weight="17" Number="1" Blueprint="Tail Fin" />
+      <object Weight="17" Number="1" Blueprint="Kite Sail" />
+      <object Weight="43" Number="1" Blueprint="Knollworm Skull" />
+      <object Weight="1" Number="1" Blueprint="Portable Beehive" />
+      <object Weight="5" Number="1" Blueprint="Goggles" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 3">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Armor 3C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Armor 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 3C">
+    <group Name="Items" Style="pickone">
+      <object Weight="70" Number="1" Blueprint="Steel Helmet" />
+      <object Weight="40" Number="1" Blueprint="Ape Fur Hat" />
+      <object Weight="40" Number="1" Blueprint="Elastyne Skull Cap" />
+      <object Weight="35" Number="1" Blueprint="Nylon Bodypack" />
+      <object Weight="35" Number="1" Blueprint="Issachari Sun Veil" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 4C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 3R">
+    <group Name="Items" Style="pickone">
+      <object Weight="15" Number="1" Blueprint="Carbide Tail Club" />
+      <object Weight="10" Number="1" Blueprint="Vanity Mirror" />
+      <object Weight="10" Number="1" Blueprint="Rubber Sheath" />
+      <object Weight="20" Number="1" Blueprint="Compass Bracelet" />
+      <object Weight="5" Number="1" Blueprint="Electric Snail Shell" />
+      <object Weight="20" Number="1" Blueprint="Square Cap" />
+      <object Weight="20" Number="1" Blueprint="Snakeskin Armlet" />
+      <object Weight="10" Number="1" Blueprint="Fork-Horned Helmet 3" />
+      <object Weight="10" Number="1" Blueprint="Fork-Horned Helmet 4" />
+      <object Weight="5" Number="1" Blueprint="Light-Obfuscating Lens" />
+      <object Weight="20" Number="1" Blueprint="Miner's Helmet" />
+      <object Weight="20" Number="1" Blueprint="Headlamp" />
+      <object Weight="5" Number="1" Blueprint="Portable Beehive" />
+      <object Weight="5" Number="1" Blueprint="Goggles" />
+      <object Weight="5" Number="1" Blueprint="Mirrorshades" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 4R" />
+    </group>
+  </population>
+  
+  <population Name="UD_Prickle Armor 4">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Armor 4C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Armor 4R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 4C">
+    <group Name="Items" Style="pickone">
+      <object Weight="90" Number="1" Blueprint="Homoelectric Wrist Warmer" />
+      <object Weight="180" Number="1" Blueprint="Plastifer Bonnet" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 5C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 4R">
+    <group Name="Items" Style="pickone">
+      <object Weight="20" Number="1" Blueprint="Electric Kite Sail" />
+      <object Weight="20" Number="1" Blueprint="Lightning Rod" />
+      <object Weight="5" Number="1" Blueprint="Ganglionic Teleprojector" />
+      <object Weight="20" Number="1" Blueprint="Spectacles" />
+      <object Weight="20" Number="1" Blueprint="Light-Obfuscating Lens" />
+      <object Weight="10" Number="1" Blueprint="Leafy Helm" />
+      <object Weight="30" Number="1" Blueprint="Ironweave Cloak" />
+      <object Weight="20" Number="1" Blueprint="Gas Mask" />
+      <object Weight="30" Number="1" Blueprint="Snakeskin Armlet" />
+      <object Weight="10" Number="1" Blueprint="Portable Beehive" />
+      <object Weight="30" Number="1" Blueprint="Mirrorshades" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 5">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Armor 5C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Armor 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 5C">
+    <group Name="Items" Style="pickone">
+      <object Weight="150" Number="1" Blueprint="Fullerite Armet" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 6C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 5R">
+    <group Name="Items" Style="pickone">
+      <object Weight="3" Number="1" Blueprint="Fullerite Tail Club" />
+      <object Weight="3" Number="1" Blueprint="Oscillating Tail Fan" />
+      <object Weight="9" Number="1" Blueprint="Ganglionic Teleprojector" />
+      <object Weight="15" Number="1" Blueprint="Fullerite Armet" />
+      <object Weight="5" Number="1" Blueprint="Quartzfur Cloak" />
+      <object Weight="5" Number="1" Blueprint="Quartzfur Hat" />
+      <object Weight="3" Number="1" Blueprint="Gas Tumbler" />
+      <object Weight="3" Number="1" Blueprint="Helping Hands" />
+      <object Weight="3" Number="1" Blueprint="Gyrocopter Backpack" />
+      <object Weight="3" Number="1" Blueprint="Slip Ring" />
+      <object Weight="3" Number="1" Blueprint="Step Sowers" />
+      <object Weight="3" Number="1" Blueprint="Point-Defense Drone" />
+      <object Weight="3" Number="1" Blueprint="Ontological Anchor" />
+      <object Weight="3" Number="1" Blueprint="Ninefold Boots" />
+      <object Weight="3" Number="1" Blueprint="Displacer Bracelet" />
+      <object Weight="2" Number="1" Blueprint="Force Bracelet" />
+      <object Weight="2" Number="1" Blueprint="Wrist Fan" />
+      <object Weight="2" Number="1" Blueprint="Wristcalc" />
+      <object Weight="2" Number="1" Blueprint="Precinct Navigator" />
+      <object Weight="2" Number="1" Blueprint="VISAGE" />
+      <object Weight="2" Number="1" Blueprint="Anti-Gravity Boots" />
+      <object Weight="2" Number="1" Blueprint="3D Cobblers" />
+      <object Weight="2" Number="1" Blueprint="Tri-Hologram Bracelet" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 6">
+    <group Name="Items" Style="pickone">
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 6C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 6C">
+    <group Name="Items" Style="pickone">
+      <object Weight="60" Number="1" Blueprint="Crysteel Coronet" />
+      <object Weight="60" Number="1" Blueprint="Crysteel Boots" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 6R">
+    <group Name="Items" Style="pickone">
+      <object Weight="3" Number="1" Blueprint="Crysteel Coronet" />
+      <object Weight="3" Number="1" Blueprint="Crysteel Boots" />
+      <object Weight="8" Number="1" Blueprint="Rainboweave Cloak" />
+      <object Weight="8" Number="1" Blueprint="Ogre Fur Cloak" />
+      <object Weight="8" Number="1" Blueprint="Ogre Fur Hat" />
+      <object Weight="2" Number="1" Blueprint="Quartzfur Cloak" />
+      <object Weight="2" Number="1" Blueprint="Quartzfur Hat" />
+      <object Weight="3" Number="1" Blueprint="Gas Tumbler" />
+      <object Weight="3" Number="1" Blueprint="Gyrocopter Backpack" />
+      <object Weight="3" Number="1" Blueprint="Slip Ring" />
+      <object Weight="3" Number="1" Blueprint="Step Sowers" />
+      <object Weight="3" Number="1" Blueprint="Ontological Anchor" />
+      <object Weight="3" Number="1" Blueprint="Ninefold Boots" />
+      <object Weight="3" Number="1" Blueprint="Displacer Bracelet" />
+      <object Weight="2" Number="1" Blueprint="Force Bracelet" />
+      <object Weight="2" Number="1" Blueprint="Wristcalc" />
+      <object Weight="2" Number="1" Blueprint="Wrist Fan" />
+      <object Weight="2" Number="1" Blueprint="Precinct Navigator" />
+      <object Weight="3" Number="1" Blueprint="VISAGE" />
+      <object Weight="3" Number="1" Blueprint="Point-Defense Drone" />
+      <object Weight="2" Number="1" Blueprint="Anti-Gravity Boots" />
+      <object Weight="2" Number="1" Blueprint="3D Cobblers" />
+      <object Weight="2" Number="1" Blueprint="Tri-Hologram Bracelet" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 7">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Armor 7C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Armor 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 7C">
+    <group Name="Items" Style="pickone">
+      <object Weight="45" Number="1" Blueprint="Flawless Crysteel Coronet" />
+      <object Weight="40" Number="1" Blueprint="Flawless Crysteel Boots" />
+      <object Weight="40" Number="1" Blueprint="Anti-Gravity Boots" />
+      <table Weight="60" Number="1" Name="UD_Prickle Armor 6C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 8C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 7R">
+    <group Name="Items" Style="pickone">
+      <object Weight="3" Number="1" Blueprint="Crysteel Tail Club" />
+      <object Weight="3" Number="1" Blueprint="Flawless Crysteel Coronet" />
+      <object Weight="3" Number="1" Blueprint="Flawless Crysteel Boots" />
+      <object Weight="2" Number="1" Blueprint="Enigma Cap" />
+      <object Weight="2" Number="1" Blueprint="Ogre Fur Cloak" />
+      <object Weight="2" Number="1" Blueprint="Ogre Fur Hat" />
+      <object Weight="2" Number="1" Blueprint="Kaleidocera Cape" />
+      <object Weight="2" Number="1" Blueprint="Kaleidocera Krakows" />
+      <object Weight="8" Number="1" Blueprint="Anti-Gravity Boots" />
+      <object Weight="8" Number="1" Blueprint="3D Cobblers"/>
+      <object Weight="8" Number="1" Blueprint="Night-Sight Interpolators"/>
+      <object Weight="8" Number="1" Blueprint="Psychic Meridian"/>
+      <object Weight="8" Number="1" Blueprint="Palladium Mesh Tabard"/>
+      <object Weight="2" Number="1" Blueprint="Tri-Hologram Bracelet"/>
+      <object Weight="3" Number="1" Blueprint="Gas Tumbler"/>
+      <object Weight="3" Number="1" Blueprint="Point-Defense Drone" />
+      <object Weight="3" Number="1" Blueprint="Ontological Anchor" />
+      <object Weight="3" Number="1" Blueprint="Ninefold Boots" />
+      <object Weight="3" Number="1" Blueprint="VISAGE" />
+      <object Weight="3" Number="1" Blueprint="Displacer Bracelet" />
+      <object Weight="2" Number="1" Blueprint="Gyrocopter Backpack" />
+      <object Chance="2" Number="1" Blueprint="Slip Ring"/>
+      <object Chance="2" Number="1" Blueprint="Step Sowers"/>
+      <object Weight="3" Number="1" Blueprint="Dazzle Cheek"/>
+      <object Weight="3" Number="1" Blueprint="Transkinetic Cuffs"/>
+      <object Weight="3" Number="1" Blueprint="Psychodyne Helmet"/>
+      <table Weight="50" Number="1" Name="UD_Prickle Armor 6R" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 8">
+    <group Name="Items" Style="pickone">
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 8C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Armor 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 8C">
+    <group Name="Items" Style="pickone">
+      <object Weight="40" Number="1" Blueprint="Zetachrome Pumps" />
+      <object Weight="45" Number="1" Blueprint="Zetachrome Apex" />
+      <table Weight="900" Number="1" Name="UD_Prickle Armor 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Armor 8R">
+    <group Name="Items" Style="pickone">
+      <object Weight="35" Number="1" Blueprint="Zetachrome Pumps" />
+      <object Weight="35" Number="1" Blueprint="Zetachrome Apex" />
+      <object Weight="15" Number="1" Blueprint="Mental Aggregator" />
+      <object Weight="15" Number="1" Blueprint="Dazzle Cheek"/>
+      <object Weight="15" Number="1" Blueprint="Transkinetic Cuffs"/>
+      <object Weight="15" Number="1" Blueprint="Psychodyne Helmet" />
+      <object Weight="3" Number="1" Blueprint="Tri-Hologram Bracelet" />
+      <object Weight="5" Number="1" Blueprint="Gigantic Chassis Plate" />
+      <table Weight="900" Number="1" Name="UD_Prickle Armor 7R" />
+    </group>
+  </population>
+</populations>

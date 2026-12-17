@@ -7,37 +7,44 @@
   -->
   <population Name="UD Prickle Pig Equipment Broad">
     <group Name="Items" Style="pickeach">
-      <object Blueprint="UD Gold Ring" Number="1-2" />
-      <table Name="DynamicInheritsTable:LightSource" Chance="25" Number="1" />
-      <table Name="UD Dynamic Head Equipment By Tier" Chance="35" Number="1" />
-      <table Name="DynamicInheritsTable:BaseCloak:Tier{ownertier}" Chance="35" Number="1" />
-      <table Name="DynamicObjectsTable:ToolsNotPhylacery:Tier{ownertier}" Chance="35" Number="1" />
-      <table Name="Junk {ownertier}" Chance="5,5,5,5,5,5" />
+      <table Number="1" Name="UD Some Gold Rings" />
+      <table Chance="25" Name="DynamicInheritsTable:LightSource" />
+      <table Chance="35" Name="UD Dynamic Head Equipment By Tier" />
+      <table Chance="35" Name="DynamicInheritsTable:BaseCloak:Tier{ownertier}" />
+      <table Chance="35" Name="DynamicObjectsTable:ToolsNotPhylacery:Tier{ownertier}" />
+      <table Chance="5,5,5,5,5,5" Name="UD_PrickleJunk {ownertier-1}" />
+      <table Chance="5,5,5"  Name="UD_PrickleJunk {ownertier}"/>
     </group>
   </population>
   
-  <population Name="UD Prickle Pig Equipment Cestus">
-    <group Name="Items" Style="pickone">
-      <table Name="DynamicInheritsTable:BaseCestus:Tier{ownertier}" Weight="40" Number="2" />
-      <table Name="DynamicInheritsTable:BaseCestus:Tier{ownertier}" Weight="10" Number="2" Hint="SetBonusModChance:30" />
-      <table Name="DynamicInheritsTable:BaseCestus:Tier{ownertier}" Weight="1" Number="2" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-    </group>
-  </population>
-  
-  <population Name="UD Prickle Pig Equipment Broad With Cestus">
+  <population Name="UD Prickle Pig Equipment Burrowing">
     <group Name="Items" Style="pickeach">
       <table Name="UD Prickle Pig Equipment Broad" />
-      <table Name="UD Prickle Pig Equipment Cestus" />
+      <table Name="Gemstones" Chance="1,1,1" />
     </group>
   </population>
 
   <population Name="UD Dynamic Head Equipment By Tier">
     <group Name="Items" Style="pickone">
-      <table Weight="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier}" Number="1" />
-      <table Weight="3" Name="DynamicInheritsTable:BaseHat:Tier{ownertier}" Number="1" />
+      <table Weight="60" Number="1" Name="DynamicInheritsTable:BaseHat:Tier{ownertier-1}" />
+      <table Weight="20" Number="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier-1}" />
+      <table Weight="3" Number="1" Name="DynamicInheritsTable:BaseHat:Tier{ownertier}" />
+      <table Weight="1" Number="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier}" />
     </group>
   </population>
 
+  <population Name="UD Some Gold Rings">
+    <object Number="1-3" Blueprint="UD Gold Ring" />
+  </population>
+
+  <population Name="UD Bunch of Gold Rings">
+    <object Number="2d2+1" Blueprint="UD Gold Ring" />
+  </population>
+
+  <population Name="UD Heaps of Gold Rings">
+    <object Number="3d3+3" Blueprint="UD Gold Ring" />
+  </population>
+  
   <!-- 
 
   Encounter changes
@@ -128,12 +135,11 @@
     <group Name="Creatures" Load="Merge">
       <table Weight="150" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
       <table Weight="150" Number="1" Name="UD Fighting Prickle Pigs" />
-      <group Weight="150" Name="Combined Prickle Pig Encounters" Style="pickeach">
+      <group Weight="75" Name="Combined Prickle Pig Encounters" Style="pickeach">
         <table Number="1" Name="UD Prickle Pig Relic Hunting Party" />
         <table Number="1" Name="UD Fighting Prickle Pigs" />
-        <object Chance="50" Number="1" Blueprint="UD Metal Prickle Pig" />
+        <object Chance="1" Number="1" Blueprint="UD Prickle Pig Villain" />
       </group>
-      <object Weight="25" Number="1" Blueprint="UD Metal Prickle Pig" />
     </group>
   </population>
 
@@ -148,9 +154,9 @@
     <group Name="Creatures" Load="Merge">
       <group Weight="500" Name="Combined Prickle Pig Encounters" Style="pickeach">
         <object Chance="50" Number="1-3" Blueprint="UD Prickle Pig" />
-        <table Chance="50,25" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+        <table Chance="50,25" Name="UD Prickle Pig Relic Hunting Party" />
         <table Number="1" Name="UD Fighting Prickle Pigs" />
-        <object Chance="1" Number="1" Blueprint="UD Metal Prickle Pig" />
+        <object Chance="1" Number="1" Blueprint="UD Prickle Pig Villain" />
       </group>
     </group>
   </population>
@@ -158,9 +164,9 @@
   <population Name="CommonOddEncounters" Load="Merge">
     <group Name="Types" Load="Merge">
       <group Weight="100" Name="Combined Prickle Pig Encounters" Style="pickeach">
-        <table Chance="100,25" Number="1" Name="UD Prickle Pig Relic Hunting Party" />
+        <table Chance="100,25" Name="UD Prickle Pig Relic Hunting Party" />
         <table Number="1" Name="UD Fighting Prickle Pigs" />
-        <object Chance="10" Number="1" Blueprint="UD Metal Prickle Pig" />
+        <object Chance="1" Number="1" Blueprint="UD Metal Prickle Pig" />
       </group>
     </group>
   </population>
@@ -360,23 +366,6 @@
     </group>
   </population>
 
-  <!--population Name="Tier5BossEncounter" Load="Merge">
-    <group Name="Creatures" Load="Merge">
-      <table Weight="4" Number="1" Name="UD Fighting Prickle Pigs" />
-      <table Weight="4" Number="1" Name="UD Templar Bloodhound Party" />
-    </group>
-  </population>
-
-  <population Name="Tier8BossEncounter" Load="Merge">
-    <table Chance="0" Number="0" Name="Tier5BossEncounter" Load="Merge" />
-    <group Name="Creatures" Style="pickone" Load="Merge">
-      <table Weight="10" Name="Tier5BossEncounter" />
-      <table Weight="5" Number="1" Name="UD Metal Prickle Pig Slaughter" />
-      <table Weight="5" Number="1" Name="UD Templar Bloodhound Party" />
-      <table Weight="2" Number="1" Name="UD Templar Bloodhound Party Major" />
-    </group>
-  </population-->
-
   <population Name="Aleksh_DeepCaves" Load="Merge">
     <object Chance="1" Number="1" Blueprint="UD Super Leader Burrowing Prickle Pig" />
     <object Chance="1" Number="1" Blueprint="UD Metal Prickle Pig" />
@@ -432,7 +421,8 @@
       <table Number="2-4" Name="UD Prickle Pig Relic Hunters With Leader" />
       <table Number="2-4" Name="Scrap {zonetier}" Hint="AdjacentToEndsWith:Prickle Pig" />
       <object Number="6-9" Blueprint="Garbage" Hint="AdjacentToEndsWith:Prickle Pig" />
-      <table Chance="50,10" Number="1" Name="Gemstones" />
+      <table Chance="50,10" Name="Gemstones" Hint="AdjacentToEndsWith:Prickle Pig" />
+      <table Number="1" Name="UD Some Gold Rings" Hint="AdjacentToEndsWith:Metal Prickle Pig" />
     </group>
   </population>
 
@@ -443,6 +433,7 @@
       <object Number="1-2" Blueprint="UD Prickle Pig" />
       <table Number="1" Name="UD Prickle Pig Villain" />
       <object Number="6-9" Blueprint="Garbage" Hint="AdjacentToEndsWith:Prickle Pig" />
+      <table Number="1" Name="UD Bunch of Gold Rings" Hint="AdjacentToEndsWith:Prickle Pig" />
       <table Chance="10" Number="1" Name="DynamicObjectsTable:Corpses:Tier{zonetier}" Hint="AdjacentToEndsWith:Dark Prickle Pig" />
       <object Chance="50" Number="1-3" Blueprint="Bloodsplatter" Hint="AdjacentToEndsWith:Dark Prickle Pig" />
     </group>
@@ -456,6 +447,8 @@
       <object Number="1-3" Blueprint="UD Prickle Pig" />
       <object Number="6-9" Blueprint="Garbage" Hint="AdjacentToEndsWith:Prickle Pig" />
       <object Number="2-5" Name="UD Prickle Pig Corpse"  Hint="AdjacentToEndsWith:Metal Prickle Pig" />
+      <table Number="1" Name="UD Bunch of Gold Rings" Hint="AdjacentToEndsWith:Prickle Pig Corpse" />
+      <table Number="1" Name="UD Some Gold Rings" Hint="AdjacentToEndsWith:Metal Prickle Pig" />
       <object Number="1-3" Blueprint="Bloodsplatter" Hint="AdjacentToEndsWith:Corpse" />
     </group>
   </population>

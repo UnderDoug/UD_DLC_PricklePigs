@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<populations Encoding="utf-8">
+  <!-- Junk Alternatives -->
+  <population Name="UD_PrickleJunk 0">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 0C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 0R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 0C">
+    <group Name="Items" Style="pickone">
+      <table Weight="50" Number="1" Name="Cash 1" />
+      <table Weight="50" Number="1" Name="Utility 1" />
+      <table Weight="50" Number="1" Name="Food 1" />
+      <table Weight="45" Number="1" Name="UD_Prickle Melee Weapons 1C" />
+      <table Weight="45" Number="1" Name="UD_Prickle Armor 1C" />
+      <table Weight="25" Number="1" Name="Meds 1" />
+      <table Weight="25" Number="1" Name="Scrap 1" />
+      <table Weight="10" Number="1" Name="Trinkets 1" />
+      <table Weight="25" Number="1" Name="Artifact 0C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 0R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 2" />
+      <table Weight="45" Number="1" Name="UD_Prickle Melee Weapons 1R" />
+      <table Weight="45" Number="1" Name="UD_Prickle Armor 1R" />
+      <table Weight="25" Number="1" Name="Scrap 1R" />
+      <table Weight="20" Number="1" Name="Artifact 0R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 1">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 1C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 1R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 1C">
+    <group Name="Items" Style="pickone">
+      <table Weight="50" Number="1" Name="Cash 1" />
+      <table Weight="50" Number="1" Name="Utility 1" />
+      <table Weight="50" Number="1" Name="Food 1" />
+      <table Weight="45" Number="1" Name="UD_Prickle Melee Weapons 1C" />
+      <table Weight="45" Number="1" Name="UD_Prickle Armor 1C" />
+      <table Weight="25" Number="1" Name="Meds 1" />
+      <table Weight="25" Number="1" Name="Scrap 1" />
+      <table Weight="10" Number="1" Name="Trinkets 1" />
+      <table Weight="25" Number="1" Name="Artifact 1C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 2C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 1R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 2" />
+      <table Weight="45" Number="1" Name="UD_Prickle Melee Weapons 1R" />
+      <table Weight="45" Number="1" Name="UD_Prickle Armor 1R" />
+      <table Weight="25" Number="1" Name="Scrap 1R" />
+      <table Weight="20" Number="1" Name="Artifact 1R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 2">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 2C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 2C">
+    <group Name="Items" Style="pickone">
+      <table Weight="25" Number="1" Name="Meds 2" />
+      <table Weight="50" Number="1" Name="Cash 2" />
+      <table Weight="50" Number="1" Name="Utility 2" />
+      <table Weight="50" Number="1" Name="Food 2" />
+      <table Weight="45" Number="1" Name="UD_Prickle Melee Weapons 2C" />
+      <table Weight="45" Number="1" Name="UD_Prickle Armor 2C" />
+      <table Weight="25" Number="1" Name="Scrap 2" />
+      <table Weight="10" Number="1" Name="Trinkets 2" />
+      <table Weight="25" Number="1" Name="Artifact 2C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 1C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 3C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 2R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 3" />
+      <table Weight="45" Number="1" Name="UD_Prickle Melee Weapons 2R" />
+      <table Weight="45" Number="1" Name="UD_Prickle Armor 2R" />
+      <table Weight="25" Number="1" Name="Scrap 2R" />
+      <table Weight="20" Number="1" Name="Artifact 2R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 1R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 3">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 3C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 3C">
+    <group Name="Items" Style="pickone">
+      <table Weight="25" Number="1" Name="Meds 3" />
+      <table Weight="50" Number="1" Name="Cash 3" />
+      <table Weight="50" Number="1" Name="Utility 3" />
+      <table Weight="60" Number="1" Name="Food 3" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 3C" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 3C" />
+      <table Weight="25" Number="1" Name="Scrap 3" />
+      <table Weight="10" Number="1" Name="Trinkets 3" />
+      <table Weight="20" Number="1" Name="Artifact 3C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 2C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 4C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 3R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 4" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 3R" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 3R" />
+      <table Weight="25" Number="1" Name="Scrap 3R" />
+      <table Weight="20" Number="1" Name="Artifact 3R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 2R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 4R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 4">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 4C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 4R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 4C">
+    <group Name="Items" Style="pickone">
+      <table Weight="25" Number="1" Name="Meds 4" />
+      <table Weight="50" Number="1" Name="Cash 4" />
+      <table Weight="50" Number="1" Name="Utility 4" />
+      <table Weight="60" Number="1" Name="Food 4" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 4C" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 4C" />
+      <table Weight="25" Number="1" Name="Scrap 4" />
+      <table Weight="10" Number="1" Name="Trinkets 4" />
+      <table Weight="20" Number="1" Name="Artifact 4C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 3C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 5C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 4R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 5" />
+      <table Weight="45" Number="1" Name="Utility 4" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 4R" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 4R" />
+      <table Weight="25" Number="1" Name="Scrap 4R" />
+      <table Weight="20" Number="1" Name="Artifact 4R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 3R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 5">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 5C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 5C">
+    <group Name="Items" Style="pickone">
+      <table Weight="25" Number="1" Name="Meds 5" />
+      <table Weight="50" Number="1" Name="Cash 5" />
+      <table Weight="60" Number="1" Name="Food 5" />
+      <table Weight="50" Number="1" Name="Utility 5" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 5C" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 5C" />
+      <table Weight="25" Number="1" Name="Scrap 5" />
+      <table Weight="10" Number="1" Name="Trinkets 5" />
+      <table Weight="20" Number="1" Name="Artifact 5C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 4C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 6C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 5R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 6" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 5R" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 5R" />
+      <table Weight="25" Number="1" Name="Scrap 5R" />
+      <table Weight="20" Number="1" Name="Artifact 5R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 4R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 6">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 6C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 6C">
+    <group Name="Items" Style="pickone">
+      <table Weight="25" Number="1" Name="Meds 6" />
+      <table Weight="50" Number="1" Name="Cash 6" />
+      <table Weight="60" Number="1" Name="Food 6" />
+      <table Weight="50" Number="1" Name="Utility 6" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 6C" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 6C" />
+      <table Weight="25" Number="1" Name="Scrap 6" />
+      <table Weight="10" Number="1" Name="Trinkets 6" />
+      <table Weight="20" Number="1" Name="Artifact 6C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 5C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 6R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 7" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 6R" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 6R" />
+      <table Weight="25" Number="1" Name="Scrap 6R" />
+      <table Weight="20" Number="1" Name="Artifact 6R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 5R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 7">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 7C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 7C">
+    <group Name="Items" Style="pickone">
+      <table Weight="25" Number="1" Name="Meds 7" />
+      <table Weight="50" Number="1" Name="Cash 7" />
+      <table Weight="60" Number="1" Name="Food 7" />
+      <table Weight="50" Number="1" Name="Utility 7" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 7C" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 7C" />
+      <table Weight="25" Number="1" Name="Scrap 7" />
+      <table Weight="10" Number="1" Name="Trinkets 7" />
+      <table Weight="20" Number="1" Name="Artifact 7C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 6C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 8C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 7R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 8" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 7R" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 7R" />
+      <table Weight="25" Number="1" Name="Scrap 7R" />
+      <table Weight="20" Number="1" Name="Artifact 7R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 6R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 8">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_PrickleJunk 8C" />
+      <table Weight="5" Number="1" Name="UD_PrickleJunk 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 8C">
+    <group Name="Items" Style="pickone">
+      <table Weight="25" Number="1" Name="Meds 8" />
+      <table Weight="50" Number="1" Name="Cash 8" />
+      <table Weight="60" Number="1" Name="Food 8" />
+      <table Weight="50" Number="1" Name="Utility 8" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 8C" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 8C" />
+      <table Weight="25" Number="1" Name="Scrap 8" />
+      <table Weight="10" Number="1" Name="Trinkets 8" />
+      <table Weight="20" Number="1" Name="Artifact 8C" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_PrickleJunk 8R">
+    <group Name="Items" Style="pickone">
+      <table Weight="45" Number="1" Name="Cash 8" />
+      <table Weight="55" Number="1" Name="UD_Prickle Melee Weapons 8R" />
+      <table Weight="55" Number="1" Name="UD_Prickle Armor 8R" />
+      <table Weight="25" Number="1" Name="Scrap 8R" />
+      <table Weight="20" Number="1" Name="Artifact 8R" />
+      <table Weight="1" Number="1" Name="UD_PrickleJunk 7R" />
+    </group>
+  </population>
+</populations>
