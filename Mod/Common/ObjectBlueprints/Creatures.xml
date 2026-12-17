@@ -198,7 +198,7 @@
 		<tag Name="ExcludeFromVillagePopulations" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="2d3-2" />
 		<inventoryobject Blueprint="UD Spiked Climbers" Chance="100" />
-		<inventoryobject Blueprint="UD Digging Cestus" Chance="100" />
+		<inventoryobject Blueprint="UD Digging Cestus" Chance="100" Number="2" />
   </object>
 
   <object Name="UD Super Leader Burrowing Prickle Pig" Inherits="UD Super Burrowing Prickle Pig">
