@@ -96,7 +96,7 @@
 		<tag Name="customMeleeOrder" Value="abilities,defensiveAbilities,items,defensiveItems,missile" />
     <part Name="ConversationScript" ConversationID="UD Prickle Pigs" />
 		<tag Name="SimpleConversation" Value="Gotta go fast!~No time for a lengthy chat!~Do you have any idea how fast I truly am?~Still fast!" />
-		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Blue" />
 		<inventoryobject Blueprint="UD Red Plastifer Runners" Number="1" Chance="25" IntProperties="AlwaysEquipAsArmor:1" />
 		<inventoryobject Blueprint="Plastifer Sneakers" Number="1" Chance="25" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
@@ -258,7 +258,7 @@
 		NeedsItemFor="to help me find relics,because I am a superior lifeform,because I told you to"
 		SacredThing="relics,gems,jewelry,being the best,the end of that blue prickle pig"
 		ArableLand="somewhere to actually belong" />
-		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Dark" />
 		<inventoryobject Blueprint="Rocket Runners" Number="1" IntProperties="AlwaysEquipAsArmor:1" />
 		<inventoryobject Blueprint="Plastifer Sneakers" Number="1" Chance="75" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="2d3-2" />
@@ -354,7 +354,7 @@
 		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures:Weight" Value="2" />
 		<tag Name="DynamicObjectsTable:PalladiumReef_Creatures" />
 		<tag Name="DynamicObjectsTable:MoonStair_Creatures" />
-		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad" />
+		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Metal" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
 		<inventoryobject Blueprint="UD Integrated Rocket Runners" Number="1" IntProperties="AlwaysEquipAsArmor:1" />
   </object>

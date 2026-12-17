@@ -3,8 +3,9 @@
   
   <population Name="Origin_WildsCohort_MutatedUDPricklePig">
     <group Name="Content" Style="pickeach">
-      <object Blueprint="UD Prickle Pig" Number="4-7" />
-      <object Blueprint="UD Burrowing Prickle Pig" Number="1-3" />
+      <object Blueprint="UD Prickle Pig" Number="3-6" />
+      <object Blueprint="UD Burrowing Prickle Pig" Number="1-2" />
+      <table Name="DynamicInheritsTable:BaseSwine:Tier{zonetier}" Number="2-4" />
     </group>
   </population>
   

@@ -489,4 +489,212 @@
       <table Weight="900" Number="1" Name="UD_Prickle Headgear 7R" />
     </group>
   </population>
+  
+  <!-- Cloaks -->
+  <population Name="UD_Prickle Cloak 1">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Cloak 1C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Cloak 1R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 1C">
+    <group Name="Items" Style="pickone">
+      <object Weight="49" Number="1" Blueprint="Worn Burnoose" />
+      <object Weight="49" Number="1" Blueprint="Quilted Shawl" />
+      <table Weight="3" Number="1" Name="UD_Prickle Cloak 2C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 1R">
+    <group Name="Items" Style="pickone">
+      <object Weight="49" Number="1" Blueprint="Albino Monkey Braid" />
+      <object Weight="49" Number="1" Blueprint="Scarlet Shawl" />
+      <table Weight="3" Number="1" Name="UD_Prickle Cloak 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 2">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Cloak 2C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Cloak 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 2C">
+    <group Name="Items" Style="pickone">
+      <object Weight="33" Number="1" Blueprint="Leather Cloak" />
+      <object Weight="33" Number="1" Blueprint="Issachari Banner" />
+      <table Weight="4" Number="1" Name="UD_Prickle Cloak 3C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 2R">
+    <group Name="Items" Style="pickone">
+      <object Weight="92" Number="1" Blueprint="Panther's Cloak" />
+      <object Weight="5" Number="1" Blueprint="Portable Beehive" />
+      <object Weight="2" Number="1" Blueprint="Mechanical Wings" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 3">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Cloak 3C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Cloak 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 3C">
+    <group Name="Items" Style="pickone">
+      <object Weight="220" Number="1" Blueprint="Nylon Bodypack" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 4C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 3R">
+    <group Name="Items" Style="pickone">
+      <object Weight="15" Number="1" Blueprint="Carbide Tail Club" />
+      <object Weight="10" Number="1" Blueprint="Vanity Mirror" />
+      <object Weight="10" Number="1" Blueprint="Rubber Sheath" />
+      <object Weight="20" Number="1" Blueprint="Compass Bracelet" />
+      <object Weight="5" Number="1" Blueprint="Electric Snail Shell" />
+      <object Weight="20" Number="1" Blueprint="Square Cap" />
+      <object Weight="20" Number="1" Blueprint="Snakeskin Armlet" />
+      <object Weight="10" Number="1" Blueprint="Fork-Horned Helmet 3" />
+      <object Weight="10" Number="1" Blueprint="Fork-Horned Helmet 4" />
+      <object Weight="5" Number="1" Blueprint="Light-Obfuscating Lens" />
+      <object Weight="20" Number="1" Blueprint="Miner's Helmet" />
+      <object Weight="20" Number="1" Blueprint="Headlamp" />
+      <object Weight="5" Number="1" Blueprint="Portable Beehive" />
+      <object Weight="5" Number="1" Blueprint="Goggles" />
+      <object Weight="5" Number="1" Blueprint="Mirrorshades" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 4R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 4">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Cloak 4C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Cloak 4R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 4C">
+    <group Name="Items" Style="pickone">
+      <object Weight="270" Number="1" Blueprint="Molly Netting" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 5C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 4R">
+    <group Name="Items" Style="pickone">
+      <object Weight="17" Number="1" Blueprint="Praetorian's Cloak" />
+      <object Weight="99" Number="1" Blueprint="Ironweave Cloak" />
+      <object Weight="66" Number="1" Blueprint="Chrome Mantle" />
+      <object Weight="33" Number="1" Blueprint="Portable Beehive" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 5">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Cloak 5C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Cloak 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 5C">
+    <group Name="Items" Style="pickone">
+      <table Weight="150" Number="1" Name="UD_Prickle Cloak 4R" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 6C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 5R">
+    <group Name="Items" Style="pickone">
+      <table Weight="39" Number="1" Name="UD_Prickle Cloak 4R" />
+      <object Weight="13" Number="1" Blueprint="Quartzfur Cloak" />
+      <object Weight="8" Number="1" Blueprint="Mercurial Cloak" />
+      <object Weight="8" Number="1" Blueprint="Gas Tumbler" />
+      <object Weight="8" Number="1" Blueprint="Helping Hands" />
+      <object Weight="8" Number="1" Blueprint="Gyrocopter Backpack" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 6">
+    <group Name="Items" Style="pickone">
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 6C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 6C">
+    <group Name="Items" Style="pickone">
+      <object Weight="60" Number="1" Blueprint="Crysteel Coronet" />
+      <object Weight="60" Number="1" Blueprint="Crysteel Boots" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 6R">
+    <group Name="Items" Style="pickone">
+      <object Weight="8" Number="1" Blueprint="Crysteel Coronet" />
+      <object Weight="22" Number="1" Blueprint="Rainboweave Cloak" />
+      <object Weight="22" Number="1" Blueprint="Ogre Fur Cloak" />
+      <object Weight="6" Number="1" Blueprint="Quartzfur Cloak" />
+      <object Weight="8" Number="1" Blueprint="Gas Tumbler" />
+      <object Weight="8" Number="1" Blueprint="Gyrocopter Backpack" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 7">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Cloak 7C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Cloak 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 7C">
+    <group Name="Items" Style="pickone">
+      <table Weight="125" Number="1" Name="UD_Prickle Cloak 6R" />
+      <table Weight="60" Number="1" Name="UD_Prickle Cloak 6C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 8C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 7R">
+    <group Name="Items" Style="pickone">
+      <object Weight="11" Number="1" Blueprint="Ogre Fur Cloak" />
+      <object Weight="11" Number="1" Blueprint="Kaleidocera Cape" />
+      <object Weight="44" Number="1" Blueprint="Palladium Mesh Tabard"/>
+      <object Weight="16" Number="1" Blueprint="Gas Tumbler"/>
+      <object Weight="11" Number="1" Blueprint="Gyrocopter Backpack" />
+      <table Weight="50" Number="1" Name="UD_Prickle Cloak 6R" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 8">
+    <group Name="Items" Style="pickone">
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 8C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Cloak 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 8C">
+    <group Name="Items" Style="pickone">
+      <table Weight="85" Number="1" Name="UD_Prickle Cloak 7R" />
+      <table Weight="900" Number="1" Name="UD_Prickle Cloak 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Cloak 8R">
+    <group Name="Items" Style="pickone">
+      <object Weight="5" Number="1" Blueprint="Gigantic Chassis Plate" />
+      <table Weight="1030" Number="1" Name="UD_Prickle Cloak 7R" />
+    </group>
+  </population>
 </populations>

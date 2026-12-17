@@ -154,7 +154,7 @@
     <part Name="Suspensor" PercentageForce="200" ChargeUse="1" />
     <part Name="ZeroPointEnergyCollector" ChargeRate="5" World="JoppaWorld,OrbWorld" />
     <part Name="ItemElements" Elements="jewels::6" />
-    <part Name="Examiner" Unknown="UnknownStrangeLoops" Alternate="UnknownOddTrinket" Complexity="1" Difficulty="3" />
+    <part Name="Examiner" Unknown="UnknownStrangeTubes" Alternate="UnknownOddTrinket" Complexity="1" Difficulty="3" />
     <part Name="Metal" />
     <tag Name="EquipSound" Value="sfx_equip_material_coin" />
     <tag Name="Tier" Value="3" />

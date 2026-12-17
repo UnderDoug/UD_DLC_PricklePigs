@@ -13,7 +13,7 @@ namespace XRL.World.Parts.Genotype
         public override void Initialize()
         {
             base.Initialize();
-
+            
             var rollRunner = ParentObject.RequirePart<UD_RollRunner>();
             if (InvertedRollerAnimation)
                 rollRunner.InvertedRollerAnimation++;

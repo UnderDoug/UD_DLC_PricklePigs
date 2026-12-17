@@ -9,40 +9,50 @@
     <group Name="Items" Style="pickeach">
       <table Number="1" Name="UD Some Gold Rings" />
       <table Chance="25" Name="DynamicInheritsTable:LightSource" />
-      <table Chance="35" Name="UD Dynamic Head Equipment By Tier" />
-      <table Chance="35" Name="DynamicInheritsTable:BaseCloak:Tier{ownertier}" />
-      <table Chance="35" Name="DynamicObjectsTable:ToolsNotPhylacery:Tier{ownertier}" />
-      <table Chance="5,5,5,5,5,5" Name="UD_PrickleJunk {ownertier}" />
-      <table Chance="5,5,5"  Name="UD_PrickleJunk {ownertier+1}"/>
     </group>
   </population>
   
   <population Name="UD Prickle Pig Equipment Blue">
     <group Name="Items" Style="pickeach">
-      <table Name="UD Prickle Pig Equipment Broad" />
-      <table Name="UD_Prickle Headgear 2" />
+      <table Number="1" Name="UD Prickle Pig Equipment Broad" />
+      <table Chance="35" Name="UD_Prickle Headgear 2" />
+      <table Chance="35" Name="UD_Prickle Cloak 2" />
+      <table Chance="15,15" Name="UD_Prickle Melee Weapon 2" />
+      <table Chance="35,25,5,5,5" Name="UD_Prickle Junk 1" />
+      <table Chance="5,5"  Name="UD_Prickle Junk 2"/>
     </group>
   </population>
   
   <population Name="UD Prickle Pig Equipment Burrowing">
     <group Name="Items" Style="pickeach">
-      <table Name="UD Prickle Pig Equipment Broad" />
-      <table Name="Gemstones" Chance="1,1,1" />
-      <table Name="UD_Prickle Headgear 4" />
+      <table Number="1" Name="UD Prickle Pig Equipment Broad" />
+      <table Chance="1,1,1" Name="Gemstones" />
+      <table Chance="35" Name="UD_Prickle Headgear 4" />
+      <table Chance="35" Name="UD_Prickle Cloak 4" />
+      <table Chance="55,35,25,5,5,5" Name="UD_Prickle Junk 3" />
+      <table Chance="5,5,5"  Name="UD_Prickle Junk 4"/>
     </group>
   </population>
   
   <population Name="UD Prickle Pig Equipment Dark">
     <group Name="Items" Style="pickeach">
-      <table Name="UD Prickle Pig Equipment Broad" />
-      <table Name="UD_Prickle Headgear 6" />
+      <table Number="1" Name="UD Prickle Pig Equipment Broad" />
+      <table Chance="35" Name="UD_Prickle Headgear 6" />
+      <table Chance="35" Name="UD_Prickle Cloak 5" />
+      <table Chance="15,15" Name="UD_Prickle Melee Weapon 6" />
+      <table Chance="35,25,5,5,5" Name="UD_Prickle Junk 5" />
+      <table Chance="5,5"  Name="UD_Prickle Junk 6"/>
     </group>
   </population>
   
   <population Name="UD Prickle Pig Equipment Metal">
     <group Name="Items" Style="pickeach">
-      <table Name="UD Prickle Pig Equipment Broad" />
-      <table Name="UD_Prickle Headgear 8" />
+      <table Number="1" Name="UD Prickle Pig Equipment Broad" />
+      <table Chance="35" Name="UD_Prickle Headgear 8" />
+      <table Chance="35" Name="UD_Prickle Cloak 5" />
+      <table Chance="15,15" Name="UD_Prickle Melee Weapon 8" />
+      <table Chance="35,25,5,5,5" Name="UD_Prickle Junk 7" />
+      <table Chance="5,5"  Name="UD_Prickle Junk 8"/>
     </group>
   </population>
 
