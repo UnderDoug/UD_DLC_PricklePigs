@@ -154,16 +154,19 @@
     <part Name="Suspensor" PercentageForce="200" ChargeUse="1" />
     <part Name="ZeroPointEnergyCollector" ChargeRate="5" World="JoppaWorld,OrbWorld" />
     <part Name="ItemElements" Elements="jewels::6" />
+    <part Name="Examiner" Unknown="UnknownStrangeLoops" Alternate="UnknownOddTrinket" Complexity="1" Difficulty="3" />
     <part Name="Metal" />
     <tag Name="EquipSound" Value="sfx_equip_material_coin" />
     <tag Name="Tier" Value="3" />
     <tag Name="Role" Value="Uncommon" />
     <tag Name="EquipmentFrameColors" Value="YWYW" />
+    <tag Name="DynamicObjectsTable:Trinkets" />
+    <tag Name="DynamicObjectsTable:Trinkets:Weight" Value="0.5" />
     <stag Name="Precious" />
   </object>
   
   <object Name="Cheap UD Gold Ring" Inherits="UD Gold Ring">
-	<tag Name="AggregateWith" Value="UD Gold Ring" />
+	  <tag Name="AggregateWith" Value="UD Gold Ring" />
     <part Name="Commerce" Value="3" />
     <tag Name="ExcludeFromDynamicEncounters" Value="*noinherit" />
   </object>

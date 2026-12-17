@@ -176,7 +176,7 @@
 		<inventoryobject Blueprint="UD_PricklePig_Claw" Number="4" /-->
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
 		<inventoryobject Blueprint="UD Spiked Climbers" Number="1" Chance="35" IntProperties="AlwaysEquipAsArmor:1" />
-		<inventoryobject Blueprint="UD Digging Cestus" Number="2" Chance="35" IntProperties="AlwaysEquipAsArmor:1" />
+		<inventoryobject Blueprint="UD Digging Cestus" Chance="30,30" IntProperties="AlwaysEquipAsArmor:1" />
 		<tag Name="DynamicObjectsTable:PricklePigs" />
 		<tag Name="DynamicObjectsTable:MinionPricklePigs" />
 		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionPricklePigs" />

@@ -47,6 +47,60 @@
   
   <!-- 
 
+  Loot changes
+
+  -->
+
+  <population Name="Trinkets 1">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Trinkets 2">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Trinkets 3">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Trinkets 4">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Trinkets 5">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Trinkets 6">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Trinkets 7">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Trinkets 8">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+  
+  <!-- 
+
   Encounter changes
 
   -->
@@ -377,7 +431,6 @@
   Encounter additions
 
   -->
-
   <population Name="UD Prickle Pig Leader">
     <group Name="Contents" Style="pickone">
       <object Number="1" Weight="95" Blueprint="UD Burrowing Prickle Pig" />
