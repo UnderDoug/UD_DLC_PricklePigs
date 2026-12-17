@@ -10,8 +10,8 @@
 
   <population Name="UD_Prickle Melee Weapons 1C">
     <group Name="Items" Style="pickone">
-      <object Weight="68" Number="1" Blueprint="Iron Maw" />
-      <object Weight="68" Number="1" Blueprint="Iron Cestus" />
+      <object Weight="68" Number="1" Blueprint="Iron Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="68" Number="1" Blueprint="Iron Cestus" Builder="UD_AlwaysEquipAsArmor" />
       <object Weight="68" Number="1" Blueprint="Wrench" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 2C" />
     </group>
@@ -19,35 +19,35 @@
 
   <population Name="UD_Prickle Melee Weapons 1R">
     <group Name="Items" Style="pickone">
-      <object Weight="68" Number="1" Blueprint="Carbide Maw" />
-      <object Weight="68" Number="1" Blueprint="Carbide Cestus" />
-      <object Weight="5" Number="1" Blueprint="Iron Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="5" Number="1" Blueprint="Iron Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="68" Number="1" Blueprint="Carbide Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="68" Number="1" Blueprint="Carbide Cestus" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Iron Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Iron Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 2R" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 2">
     <group Name="Items" Style="pickone">
-      <table Weight="95" Number="1" Name="UD_Prickle Melee Weapons 2C" />
-      <table Weight="5" Number="1" Name="UD_Prickle Melee Weapons 2R" />
+      <table Weight="95" Number="1" Name="UD_Prickle Melee Weapons 2C" Builder="UD_AlwaysEquipAsArmor" />
+      <table Weight="5" Number="1" Name="UD_Prickle Melee Weapons 2R" Builder="UD_AlwaysEquipAsArmor" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 2C">
     <group Name="Items" Style="pickone">
-      <object Weight="48" Number="1" Blueprint="Iron Maw" />
-      <object Weight="48" Number="1" Blueprint="Iron Cestus" />
+      <object Weight="48" Number="1" Blueprint="Iron Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="48" Number="1" Blueprint="Iron Cestus" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 3C" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 2R">
     <group Name="Items" Style="pickone">
-      <object Weight="80" Number="1" Blueprint="Carbide Maw" />
-      <object Weight="80" Number="1" Blueprint="Carbide Cestus" />
-      <object Weight="5" Number="1" Blueprint="Iron Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="5" Number="1" Blueprint="Iron Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="80" Number="1" Blueprint="Carbide Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="80" Number="1" Blueprint="Carbide Cestus" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Iron Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Iron Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 3R" />
     </group>
   </population>
@@ -61,18 +61,18 @@
 
   <population Name="UD_Prickle Melee Weapons 3C">
     <group Name="Items" Style="pickone">
-      <object Weight="43" Number="1" Blueprint="Carbide Maw" />
-      <object Weight="43" Number="1" Blueprint="Carbide Cestus" />
+      <object Weight="43" Number="1" Blueprint="Carbide Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="43" Number="1" Blueprint="Carbide Cestus" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 4C" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 3R">
     <group Name="Items" Style="pickone">
-      <object Weight="65" Number="1" Blueprint="Carbide Maw" />
-      <object Weight="65" Number="1" Blueprint="Carbide Cestus" />
-      <object Weight="5" Number="1" Blueprint="Carbide Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="5" Number="1" Blueprint="Carbide Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="65" Number="1" Blueprint="Carbide Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="65" Number="1" Blueprint="Carbide Cestus" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Carbide Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Carbide Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 4R" />
     </group>
   </population>
@@ -86,18 +86,18 @@
 
   <population Name="UD_Prickle Melee Weapons 4C">
     <group Name="Items" Style="pickone">
-      <object Weight="43" Number="1" Blueprint="Carbide Maw" />
-      <object Weight="43" Number="1" Blueprint="Carbide Cestus" />
+      <object Weight="43" Number="1" Blueprint="Carbide Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="43" Number="1" Blueprint="Carbide Cestus" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 5C" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 4R">
     <group Name="Items" Style="pickone">
-      <object Weight="100" Number="1" Blueprint="Fullerite Maw" />
-      <object Weight="100" Number="1" Blueprint="Fullerite Cestus" />
-      <object Weight="17" Number="1" Blueprint="Carbide Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="17" Number="1" Blueprint="Carbide Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="100" Number="1" Blueprint="Fullerite Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="100" Number="1" Blueprint="Fullerite Cestus" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="17" Number="1" Blueprint="Carbide Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="17" Number="1" Blueprint="Carbide Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 5R" />
     </group>
   </population>
@@ -111,18 +111,18 @@
 
   <population Name="UD_Prickle Melee Weapons 5C">
     <group Name="Items" Style="pickone">
-      <object Weight="43" Number="1" Blueprint="Fullerite Maw" />
-      <object Weight="43" Number="1" Blueprint="Fullerite Cestus" />
+      <object Weight="43" Number="1" Blueprint="Fullerite Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="43" Number="1" Blueprint="Fullerite Cestus" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 6C" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 5R">
     <group Name="Items" Style="pickone">
-      <object Weight="110" Number="1" Blueprint="Fullerite Maw" />
-      <object Weight="110" Number="1" Blueprint="Fullerite Cestus" />
-      <object Weight="12" Number="1" Blueprint="Fullerite Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="12" Number="1" Blueprint="Fullerite Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="110" Number="1" Blueprint="Fullerite Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="110" Number="1" Blueprint="Fullerite Cestus" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="12" Number="1" Blueprint="Fullerite Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="12" Number="1" Blueprint="Fullerite Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 6R" />
     </group>
   </population>
@@ -136,18 +136,18 @@
 
   <population Name="UD_Prickle Melee Weapons 6C">
     <group Name="Items" Style="pickone">
-      <object Weight="43" Number="1" Blueprint="Fullerite Maw" />
-      <object Weight="43" Number="1" Blueprint="Fullerite Cestus" />
-      <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 7C" />
+      <object Weight="43" Number="1" Blueprint="Fullerite Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="43" Number="1" Blueprint="Fullerite Cestus" Builder="UD_AlwaysEquipAsArmor" />
+      <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 7C" Builder="UD_AlwaysEquipAsArmor" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 6R">
     <group Name="Items" Style="pickone">
-      <object Weight="75" Number="1" Blueprint="Crysteel Maw" />
-      <object Weight="75" Number="1" Blueprint="Crysteel Cestus" />
-      <object Weight="5" Number="1" Blueprint="Fullerite Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="5" Number="1" Blueprint="Fullerite Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="75" Number="1" Blueprint="Crysteel Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="75" Number="1" Blueprint="Crysteel Cestus" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Fullerite Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="5" Number="1" Blueprint="Fullerite Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 7R" />
     </group>
   </population>
@@ -161,8 +161,8 @@
 
   <population Name="UD_Prickle Melee Weapons 7C">
     <group Name="Items" Style="pickone">
-      <object Weight="55" Number="1" Blueprint="Crysteel Maw" />
-      <object Weight="55" Number="1" Blueprint="Crysteel Cestus" />
+      <object Weight="55" Number="1" Blueprint="Crysteel Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="55" Number="1" Blueprint="Crysteel Cestus" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="40" Number="1" Name="UD_Prickle Melee Weapons 6C" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 8C" />
     </group>
@@ -170,8 +170,8 @@
 
   <population Name="UD_Prickle Melee Weapons 7R">
     <group Name="Items" Style="pickone">
-      <object Weight="87" Number="1" Blueprint="Crysteel Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="87" Number="1" Blueprint="Crysteel Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="87" Number="1" Blueprint="Crysteel Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="87" Number="1" Blueprint="Crysteel Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="75" Number="1" Name="UD_Prickle Melee Weapons 6R" />
       <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 8R" />
     </group>
@@ -186,16 +186,16 @@
 
   <population Name="UD_Prickle Melee Weapons 8C">
     <group Name="Items" Style="pickone">
-      <object Weight="55" Number="1" Blueprint="Crysteel Maw" />
-      <object Weight="55" Number="1" Blueprint="Crysteel Cestus" />
+      <object Weight="55" Number="1" Blueprint="Crysteel Maw" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="55" Number="1" Blueprint="Crysteel Cestus" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="900" Number="1" Name="UD_Prickle Melee Weapons 7C" />
     </group>
   </population>
 
   <population Name="UD_Prickle Melee Weapons 8R">
     <group Name="Items" Style="pickone">
-      <object Weight="85" Number="1" Blueprint="Crysteel Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" />
-      <object Weight="85" Number="1" Blueprint="Crysteel Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" />
+      <object Weight="85" Number="1" Blueprint="Crysteel Maw" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
+      <object Weight="85" Number="1" Blueprint="Crysteel Cestus" Hint="SetBonusModChance:30,SetMinModNumber:1" Builder="UD_AlwaysEquipAsArmor" />
       <table Weight="900" Number="1" Name="UD_Prickle Melee Weapons 7R" />
     </group>
   </population>
