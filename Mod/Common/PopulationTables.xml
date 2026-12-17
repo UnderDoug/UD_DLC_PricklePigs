@@ -12,8 +12,15 @@
       <table Chance="35" Name="UD Dynamic Head Equipment By Tier" />
       <table Chance="35" Name="DynamicInheritsTable:BaseCloak:Tier{ownertier}" />
       <table Chance="35" Name="DynamicObjectsTable:ToolsNotPhylacery:Tier{ownertier}" />
-      <table Chance="5,5,5,5,5,5" Name="UD_PrickleJunk {ownertier-1}" />
-      <table Chance="5,5,5"  Name="UD_PrickleJunk {ownertier}"/>
+      <table Chance="5,5,5,5,5,5" Name="UD_PrickleJunk {ownertier}" />
+      <table Chance="5,5,5"  Name="UD_PrickleJunk {ownertier+1}"/>
+    </group>
+  </population>
+  
+  <population Name="UD Prickle Pig Equipment Blue">
+    <group Name="Items" Style="pickeach">
+      <table Name="UD Prickle Pig Equipment Broad" />
+      <table Name="UD_Prickle Headgear 2" />
     </group>
   </population>
   
@@ -21,15 +28,30 @@
     <group Name="Items" Style="pickeach">
       <table Name="UD Prickle Pig Equipment Broad" />
       <table Name="Gemstones" Chance="1,1,1" />
+      <table Name="UD_Prickle Headgear 4" />
+    </group>
+  </population>
+  
+  <population Name="UD Prickle Pig Equipment Dark">
+    <group Name="Items" Style="pickeach">
+      <table Name="UD Prickle Pig Equipment Broad" />
+      <table Name="UD_Prickle Headgear 6" />
+    </group>
+  </population>
+  
+  <population Name="UD Prickle Pig Equipment Metal">
+    <group Name="Items" Style="pickeach">
+      <table Name="UD Prickle Pig Equipment Broad" />
+      <table Name="UD_Prickle Headgear 8" />
     </group>
   </population>
 
   <population Name="UD Dynamic Head Equipment By Tier">
     <group Name="Items" Style="pickone">
-      <table Weight="60" Number="1" Name="DynamicInheritsTable:BaseHat:Tier{ownertier-1}" />
-      <table Weight="20" Number="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier-1}" />
-      <table Weight="3" Number="1" Name="DynamicInheritsTable:BaseHat:Tier{ownertier}" />
-      <table Weight="1" Number="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier}" />
+      <table Weight="60" Number="1" Name="DynamicInheritsTable:BaseHat:Tier{ownertier}" />
+      <table Weight="20" Number="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier}" />
+      <table Weight="3" Number="1" Name="DynamicInheritsTable:BaseHat:Tier{ownertier+1}" />
+      <table Weight="1" Number="1" Name="DynamicInheritsTable:BaseHelmet:Tier{ownertier+1}" />
     </group>
   </population>
 

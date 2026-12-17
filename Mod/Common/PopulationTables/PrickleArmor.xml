@@ -298,4 +298,195 @@
       <table Weight="900" Number="1" Name="UD_Prickle Armor 7R" />
     </group>
   </population>
+  
+  <!-- Headgear -->
+  <population Name="UD_Prickle Headgear 1">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Headgear 1C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Headgear 1R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 1C">
+    <group Name="Items" Style="pickone">
+      <object Weight="65" Number="1" Blueprint="Leather Cap" />
+      <object Weight="34" Number="1" Blueprint="Witchwood Wreath" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 2C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 1R">
+    <group Name="Items" Style="pickone">
+      <object Weight="66" Number="1" Blueprint="Knollworm Skull" />
+      <object Weight="52" Number="1" Blueprint="Wide-brimmed Hat" />
+      <table Weight="3" Number="1" Name="UD_Prickle Headgear 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 2">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Headgear 2C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Headgear 2R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 2C">
+    <group Name="Items" Style="pickone">
+      <object Weight="66" Number="1" Blueprint="Leather Cloak" />
+      <table Weight="4" Number="1" Name="UD_Prickle Headgear 3C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 2R">
+    <group Name="Items" Style="pickone">
+      <object Weight="100" Number="1" Blueprint="Knollworm Skull" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 3">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Headgear 3C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Headgear 3R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 3C">
+    <group Name="Items" Style="pickone">
+      <object Weight="110" Number="1" Blueprint="Steel Helmet" />
+      <object Weight="55" Number="1" Blueprint="Ape Fur Hat" />
+      <object Weight="55" Number="1" Blueprint="Elastyne Skull Cap" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 4C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 3R">
+    <group Name="Items" Style="pickone">
+      <object Weight="15" Number="1" Blueprint="Electric Snail Shell" />
+      <object Weight="30" Number="1" Blueprint="Square Cap" />
+      <object Weight="20" Number="1" Blueprint="Fork-Horned Helmet 3" />
+      <object Weight="20" Number="1" Blueprint="Fork-Horned Helmet 4" />
+      <object Weight="45" Number="1" Blueprint="Miner's Helmet" />
+      <object Weight="25" Number="1" Blueprint="Headlamp" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 4R" />
+    </group>
+  </population>
+  
+  <population Name="UD_Prickle Headgear 4">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Headgear 4C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Headgear 4R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 4C">
+    <group Name="Items" Style="pickone">
+      <object Weight="270" Number="1" Blueprint="Plastifer Bonnet" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 5C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 4R">
+    <group Name="Items" Style="pickone">
+      <object Weight="60" Number="1" Blueprint="Ganglionic Teleprojector" />
+      <object Weight="155" Number="1" Blueprint="Leafy Helm" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 5">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Headgear 5C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Headgear 5R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 5C">
+    <group Name="Items" Style="pickone">
+      <object Weight="150" Number="1" Blueprint="Fullerite Armet" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 6C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 5R">
+    <group Name="Items" Style="pickone">
+      <object Weight="16" Number="1" Blueprint="Ganglionic Teleprojector" />
+      <object Weight="46" Number="1" Blueprint="Fullerite Armet" />
+      <object Weight="22" Number="1" Blueprint="Quartzfur Hat" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 6">
+    <group Name="Items" Style="pickone">
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 6C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 6R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 6C">
+    <group Name="Items" Style="pickone">
+      <object Weight="120" Number="1" Blueprint="Crysteel Coronet" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 6R">
+    <group Name="Items" Style="pickone">
+      <object Weight="11" Number="1" Blueprint="Crysteel Coronet" />
+      <object Weight="58" Number="1" Blueprint="Ogre Fur Hat" />
+      <object Weight="6" Number="1" Blueprint="Quartzfur Hat" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 7">
+    <group Name="Items" Style="pickone">
+      <table Weight="95" Number="1" Name="UD_Prickle Headgear 7C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Headgear 7R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 7C">
+    <group Name="Items" Style="pickone">
+      <object Weight="125" Number="1" Blueprint="Flawless Crysteel Coronet" />
+      <table Weight="60" Number="1" Name="UD_Prickle Headgear 6C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 8C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 7R">
+    <group Name="Items" Style="pickone">
+      <object Weight="18" Number="1" Blueprint="Flawless Crysteel Coronet" />
+      <object Weight="12" Number="1" Blueprint="Enigma Cap" />
+      <object Weight="12" Number="1" Blueprint="Ogre Fur Hat" />
+      <object Weight="28" Number="1" Blueprint="Psychic Meridian"/>
+      <object Weight="18" Number="1" Blueprint="Psychodyne Helmet"/>
+      <table Weight="50" Number="1" Name="UD_Prickle Headgear 6R" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 8">
+    <group Name="Items" Style="pickone">
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 8C" />
+      <table Weight="1" Number="1" Name="UD_Prickle Headgear 8R" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 8C">
+    <group Name="Items" Style="pickone">
+      <object Weight="85" Number="1" Blueprint="Zetachrome Apex" />
+      <table Weight="900" Number="1" Name="UD_Prickle Headgear 7C" />
+    </group>
+  </population>
+
+  <population Name="UD_Prickle Headgear 8R">
+    <group Name="Items" Style="pickone">
+      <object Weight="95" Number="1" Blueprint="Zetachrome Apex" />
+      <object Weight="25" Number="1" Blueprint="Mental Aggregator" />
+      <object Weight="25" Number="1" Blueprint="Psychodyne Helmet" />
+      <table Weight="900" Number="1" Name="UD_Prickle Headgear 7R" />
+    </group>
+  </population>
 </populations>
