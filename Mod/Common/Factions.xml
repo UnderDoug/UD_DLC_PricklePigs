@@ -18,19 +18,13 @@
       EmblemDetailColor="w">
     <partreputation About="Quills" Value="50" />
     <feeling About="*" Value="0" />
+    <feeling About="Swine" Value="100" />
+    <feeling About="Urchins" Value="50" />
+    <feeling About="Dogs" Value="50" />
+    <feeling About="Cats" Value="50" />
+    <feeling About="Winged Mammals" Value="50" />
+    <feeling About="Robots" Value="-100" />
     <feeling About="UD_DarkPricklePigs" Value="-250" />
-    <!--factionworshipattitudes>
-      <factionworshipattitude Name="Barathrumites" Attitude="100" />
-      <factionworshipattitude Name="Urchins" Attitude="50" />
-      <factionworshipattitude Name="UD_DarkPricklePigs" Attitude="-100" />
-      <factionworshipattitude Name="Templar" Attitude="-100" />
-      <factionworshipattitude Name="SultanCult1" Attitude="50" />
-      <factionworshipattitude Name="SultanCult2" Attitude="50" />
-      <factionworshipattitude Name="SultanCult3" Attitude="50" />
-      <factionworshipattitude Name="SultanCult4" Attitude="50" />
-      <factionworshipattitude Name="SultanCult5" Attitude="50" />
-      <factionworshipattitude Name="Resheph" Attitude="50" />
-    </factionworshipattitudes-->
     <waterritual
       Join="false"
       Skill="Tactics_Juke"
@@ -47,52 +41,84 @@
         Description="ancient places of importance, the relics hidden within them, and the whereabouts of anyone who can assist with locating either" />
     </interests>
   </faction>
+  
   <faction
-    Name="UD_DarkPricklePigs"
-    DisplayName="dark prickle pigs"
-    Old="false"
-    Parent="UD_PricklePigs"
-    InitialPlayerReputation="-800"
-    PositiveSound="Sounds/Reputation/sfx_reputation_unshelledReptiles_positive"
-    NegativeSound="Sounds/Reputation/sfx_reputation_unshelledReptiles_negative"
-    EmblemTile="Creatures/Prickle_Pig_Shadow.png"
-    EmblemTileColor="K"
-    EmblemDetailColor="r">
-  <partreputation About="Quills" Value="50" />
-  <feeling About="*" Value="-450" />
-  <feeling About="UD_PricklePigs" Value="-1200" />
-  <feeling About="UD_DarkPricklePigs" Value="-450" />
-  <!--factionworshipattitudes>
-    <factionworshipattitude Name="UD_DarkPricklePigs" Attitude="100" />
-    <factionworshipattitude Name="UD_PricklePigs" Attitude="-100" />
-    <factionworshipattitude Name="Barathrumites" Attitude="-50" />
-    <factionworshipattitude Name="Urchins" Attitude="50" />
-    <factionworshipattitude Name="Templar" Attitude="-100" />
-    <factionworshipattitude Name="SultanCult1" Attitude="50" />
-    <factionworshipattitude Name="SultanCult2" Attitude="50" />
-    <factionworshipattitude Name="SultanCult3" Attitude="50" />
-    <factionworshipattitude Name="SultanCult4" Attitude="50" />
-    <factionworshipattitude Name="SultanCult5" Attitude="50" />
-    <factionworshipattitude Name="Resheph" Attitude="50" />
-  </factionworshipattitudes-->
-  <waterritual
-    Join="false"
-    BuyMostValuableItem="false"
-    />
-  <interests
-    BuyDescription=" desparate for "
-    SellDescription=" hoping "
-    >
-    <interest
-      Tags="rusty,dark prickle pig"
-      WillBuy="false" WillSell="true"
-      MatchAny="true"
-      Description="you'll get lost, faker" />
-    <interest
-      Tags="artifact,prickle pig"
-      WillBuy="true" WillSell="false"
-      MatchAny="true"
-      Description="powerful relics and fakers to defeat" />
-  </interests>
-</faction>
+      Name="UD_DarkPricklePigs"
+      DisplayName="dark prickle pigs"
+      Old="false"
+      Parent="UD_PricklePigs"
+      InitialPlayerReputation="-800"
+      PositiveSound="Sounds/Reputation/sfx_reputation_unshelledReptiles_positive"
+      NegativeSound="Sounds/Reputation/sfx_reputation_unshelledReptiles_negative"
+      EmblemTile="Creatures/Prickle_Pig_Shadow.png"
+      EmblemTileColor="K"
+      EmblemDetailColor="r">
+    <partreputation About="Quills" Value="50" />
+    <feeling About="*" Value="-250" />
+    <feeling About="Robots" Value="100" />
+    <feeling About="Swine" Value="50" />
+    <feeling About="Urchins" Value="0" />
+    <feeling About="Dogs" Value="0" />
+    <feeling About="Cats" Value="0" />
+    <feeling About="Winged Mammals" Value="0" />
+    <feeling About="UD_PricklePigs" Value="-450" />
+    <feeling About="UD_DarkPricklePigs" Value="-150" />
+    <waterritual
+      Join="false"
+      BuyMostValuableItem="false"
+      />
+    <interests
+      BuyDescription=" desparate for "
+      SellDescription=" hoping "
+      >
+      <interest
+        Tags="rusty,dark prickle pig"
+        WillBuy="false" WillSell="true"
+        MatchAny="true"
+        Description="you'll get lost, faker" />
+      <interest
+        Tags="artifact,prickle pig"
+        WillBuy="true" WillSell="false"
+        MatchAny="true"
+        Description="powerful relics and fakers to defeat" />
+    </interests>
+  </faction>
+
+  <!-- Merge feeligns into base-game factions -->
+  <faction Name="Swine" Load="Merge">
+    <feeling About="UD_PricklePigs" Value="100" />
+    <feeling About="UD_DarkPricklePigs" Value="50" />
+    <interests Load="Merge">
+      <interest Tags="prickle pig,lair" />
+    </interests>
+  </faction>
+  <faction Name="Urchins" Load="Merge">
+    <feeling About="UD_PricklePigs" Value="50" />
+    <feeling About="UD_DarkPricklePigs" Value="0" />
+    <interests Load="Merge">
+      <interest Tags="prickle pig,lair" />
+    </interests>
+  </faction>
+  <faction Name="Dogs" Load="Merge">
+    <feeling About="UD_PricklePigs" Value="50" />
+    <feeling About="UD_DarkPricklePigs" Value="0" />
+  </faction>
+  <faction Name="Cats" Load="Merge">
+    <feeling About="UD_PricklePigs" Value="50" />
+    <feeling About="UD_DarkPricklePigs" Value="0" />
+  </faction>
+  <faction Name="Winged Mammals" Load="Merge">
+    <feeling About="UD_PricklePigs" Value="0" />
+    <feeling About="UD_DarkPricklePigs" Value="50" />
+    <interests Load="Merge">
+      <interest Tags="dark prickle pig,lair" />
+    </interests>
+  </faction>
+  <faction Name="Robots" Load="Merge">
+    <feeling About="UD_PricklePigs" Value="-100" />
+    <feeling About="UD_DarkPricklePigs" Value="100" />
+    <interests Load="Merge">
+      <interest Tags="dark prickle pig,lair" />
+    </interests>
+  </faction>
 </factions>

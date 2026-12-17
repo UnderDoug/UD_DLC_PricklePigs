@@ -97,8 +97,6 @@
     <part Name="ConversationScript" ConversationID="UD Prickle Pigs" />
 		<tag Name="SimpleConversation" Value="Gotta go fast!~No time for a lengthy chat!~Do you have any idea how fast I truly am?~Still fast!" />
 		<tag Name="InventoryPopulationTable" Value="UD Prickle Pig Equipment Broad With Cestus" />
-		<!--inventoryobject Blueprint="UD_PricklePig_Bite" Number="1" />
-		<inventoryobject Blueprint="UD_PricklePig_Claw" Number="4" /-->
 		<inventoryobject Blueprint="UD Red Plastifer Runners" Number="1" Chance="25" IntProperties="AlwaysEquipAsArmor:1" />
 		<inventoryobject Blueprint="Plastifer Sneakers" Number="1" Chance="25" />
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
@@ -111,15 +109,7 @@
 		<tag Name="DynamicObjectsTable:Flowerfields_Creatures" />
 		<tag Name="DynamicObjectsTable:Ruins_Creatures" />
 		<tag Name="DynamicObjectsTable:Ruins_Creatures:Weight" Value="2" />
-    </object>
-	<!--object Name="UD_PricklePig_Bite" Inherits="Bite">
-		<part Name="MeleeWeapon" BaseDamage="1d3+1" />
-	</object>
-	<object Name="UD_PricklePig_Claw" Inherits="NaturalWeapon">
-		<part Name="Render" DisplayName="claw" Tile="Mutations/claw-paw.png" ColorString="&amp;w" />
-		<part Name="MeleeWeapon" BaseDamage="1d3" Skill="ShortBlades" Stat="Strength" Slot="Foot" />
-		<tag Name="WeaponVariant" Value="Claw" />
-	</object-->
+  </object>
 
   <object Name="UD Super Prickle Pig" Inherits="UD Prickle Pig">
 		<part Name="Uplift"
@@ -277,7 +267,6 @@
 		<inventoryobject Blueprint="UD Gold Ring" Number="2d3-2" />
 		<inventoryobject Blueprint="@Junk 6" Number="1d2-1" />
 		<tag Name="DynamicObjectsTable:DarkPricklePigs" />
-		<tag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
 		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionDarkPricklePigs" />
 		<tag Name="DynamicObjectsTable:DeepJungle_Creatures" />
 		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures" />
@@ -364,8 +353,7 @@
 			ArableLand="[LOCATION: current target; TARGET: unknown],[LOCATION: current target; TARGET: acquiring...]"
 			ValuedOre="[OBJECT: target]" />
 		<tag Name="DynamicObjectsTable:DarkPricklePigs" />
-		<tag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
-		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="LairMinions" Value="DynamicObjectsTable:MinionMetalPricklePigs" />
 		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures" />
 		<tag Name="DynamicObjectsTable:BaroqueRuins_Creatures:Weight" Value="2" />
 		<tag Name="DynamicObjectsTable:PalladiumReef_Creatures" />
@@ -374,20 +362,8 @@
 		<inventoryobject Blueprint="UD Gold Ring" Number="1d3-1" />
 		<inventoryobject Blueprint="@Junk 6" Number="1d3-1" />
 		<inventoryobject Blueprint="@Junk 7" Number="1d2-1" />
-		<!--inventoryobject Blueprint="UD_MetalPricklePig_Bite" Number="1" />
-		<inventoryobject Blueprint="UD_MetalPricklePig_Claw" Number="4" /-->
 		<inventoryobject Blueprint="UD Integrated Rocket Runners" Number="1" IntProperties="AlwaysEquipAsArmor:1" />
   </object>
-  <!--object Name="UD_MetalPricklePig_Bite" Inherits="UD_PricklePig_Bite">
-		<part Name="Render" DisplayName="metal bite" ColorString="&amp;C" />
-		<part Name="MeleeWeapon" BaseDamage="3d3+3" />
-		<part Name="Metal" />
-  </object-->
-  <!--object Name="UD_MetalPricklePig_Claw" Inherits="NaturalWeapon">
-		<part Name="Render" DisplayName="metal claw" Tile="natural-weapon-claw.bmp" ColorString="&amp;C" />
-		<part Name="MeleeWeapon" BaseDamage="3d3+3" Skill="ShortBlades" Stat="Strength" Slot="Foot" />
-		<part Name="Metal" />
-  </object-->
   <object Name="UD Integrated Rocket Runners" Inherits="Rocket Runners">
 		<!-- TileColor is black pixels, DetailColor is white pixels -->
 		<part Name="Render" DisplayName="{{c|in{{r|}}tegr{{W|}}{{Y|a}}ted}} {{rocket|rocket}} {{Y|runners}}"
@@ -487,4 +463,23 @@
     <inventoryobject Blueprint="UD Red Plastifer Runners" />
     <tag Name="ExcludeFromDynamicEncounters" Value="*noinherit" />
   </object>
+  
+  <!-- Lair Additions -->
+  <object Name="BaseSwine" Load="Merge">
+    <tag Name="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionMetalPricklePigs" />
+  </object>
+  <object Name="BaseUrchin" Load="Merge">
+    <tag Name="DynamicObjectsTable:MinionPricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
+		<tag Name="DynamicObjectsTable:MinionMetalPricklePigs" />
+  </object>
+  <object Name="BaseBat" Load="Merge">
+		<tag Name="DynamicObjectsTable:MinionDarkPricklePigs" />
+  </object>
+  <object Name="BaseRobot" Load="Merge">
+		<tag Name="DynamicObjectsTable:MinionMetalPricklePigs" />
+  </object>
+  
 </objects>
