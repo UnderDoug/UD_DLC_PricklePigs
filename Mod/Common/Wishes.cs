@@ -5,7 +5,7 @@ using System.Text;
 using XRL;
 using XRL.Wish;
 
-namespace UD_DLC_PricklePigs.Mod.Common
+namespace UD_DLC_PricklePigs.Mod
 {
     [HasWishCommand]
     public static class Wishes

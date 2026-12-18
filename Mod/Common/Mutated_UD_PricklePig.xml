@@ -11,13 +11,11 @@
     <originCategory Name="Standard" />
     <origin Name="WildsHills" />
     <origin Name="WildsDesertCanyon" />
-    <origin Name="Wilds_UD_Ruins" />
     <subtypes Name="Animal Callings" Title="Animal Ballings">
       <subtype Name="Escaped Pet" Foreground="r" DetailColor="m" Tile="Creatures/Prickle_Pig_Rose_INV.png" />
       <subtype Name="Wild Animal" Foreground="w" DetailColor="B" Tile="Creatures/Prickle_Pig_INV.png" >
         <origin Name="WildsHills" />
         <origin Name="WildsDesertCanyon" />
-        <origin Name="Wilds_UD_Ruins" />
       </subtype>
     </subtypes>
     <subtypes Name="Callings" Title="Humanoid Ballings" Native="false">
