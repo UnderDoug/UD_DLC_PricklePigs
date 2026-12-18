@@ -93,14 +93,14 @@
   <faction Name="Swine" Load="Merge">
     <feeling About="UD_PricklePigs" Value="100" />
     <feeling About="UD_DarkPricklePigs" Value="50" />
-    <interests Load="Merge">
+    <interests>
       <interest Tags="prickle pig,lair" />
     </interests>
   </faction>
   <faction Name="Urchins" Load="Merge">
     <feeling About="UD_PricklePigs" Value="50" />
     <feeling About="UD_DarkPricklePigs" Value="0" />
-    <interests Load="Merge">
+    <interests>
       <interest Tags="prickle pig,lair" />
     </interests>
   </faction>
@@ -115,7 +115,7 @@
   <faction Name="Winged Mammals" Load="Merge">
     <feeling About="UD_PricklePigs" Value="0" />
     <feeling About="UD_DarkPricklePigs" Value="50" />
-    <interests Load="Merge">
+    <interests>
       <interest Tags="dark prickle pig,lair" />
     </interests>
   </faction>
@@ -125,7 +125,7 @@
   <faction Name="Robots" Load="Merge">
     <feeling About="UD_PricklePigs" Value="-100" />
     <feeling About="UD_DarkPricklePigs" Value="100" />
-    <interests Load="Merge">
+    <interests>
       <interest Tags="dark prickle pig,lair" />
     </interests>
   </faction>

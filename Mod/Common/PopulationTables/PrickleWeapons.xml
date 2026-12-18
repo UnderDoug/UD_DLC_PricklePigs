@@ -29,8 +29,8 @@
 
   <population Name="UD_Prickle Melee Weapons 2">
     <group Name="Items" Style="pickone">
-      <table Weight="95" Number="1" Name="UD_Prickle Melee Weapons 2C" Builder="UD_AlwaysEquipAsArmor" />
-      <table Weight="5" Number="1" Name="UD_Prickle Melee Weapons 2R" Builder="UD_AlwaysEquipAsArmor" />
+      <table Weight="95" Number="1" Name="UD_Prickle Melee Weapons 2C" />
+      <table Weight="5" Number="1" Name="UD_Prickle Melee Weapons 2R" />
     </group>
   </population>
 
@@ -138,7 +138,7 @@
     <group Name="Items" Style="pickone">
       <object Weight="43" Number="1" Blueprint="Fullerite Maw" Builder="UD_AlwaysEquipAsArmor" />
       <object Weight="43" Number="1" Blueprint="Fullerite Cestus" Builder="UD_AlwaysEquipAsArmor" />
-      <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 7C" Builder="UD_AlwaysEquipAsArmor" />
+      <table Weight="1" Number="1" Name="UD_Prickle Melee Weapons 7C" />
     </group>
   </population>
 
