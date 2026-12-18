@@ -13,26 +13,26 @@
     <origin Name="WildsDesertCanyon" />
     <origin Name="Wilds_UD_Ruins" />
     <subtypes Name="Animal Callings" Title="Animal Ballings">
-      <subtype Name="Escaped Pet" Foreground="w" DetailColor="B" Tile="Creatures/Prickle_Pig_INV.png" />
-      <subtype Name="Wild Animal" Foreground="K" DetailColor="r" Tile="Creatures/Prickle_Pig_Shadow.png" >
+      <subtype Name="Escaped Pet" Foreground="r" DetailColor="m" Tile="Creatures/Prickle_Pig_Rose_INV.png" />
+      <subtype Name="Wild Animal" Foreground="w" DetailColor="B" Tile="Creatures/Prickle_Pig_INV.png" >
         <origin Name="WildsHills" />
         <origin Name="WildsDesertCanyon" />
         <origin Name="Wilds_UD_Ruins" />
       </subtype>
     </subtypes>
     <subtypes Name="Callings" Title="Humanoid Ballings" Native="false">
-      <subtype Name="Apostle" Foreground="K" DetailColor="m" DisplayName="Scion" Tile="Creatures/Prickle_Pig_Shadow.png" />
-      <subtype Name="Arconaut" Foreground="w" DetailColor="b" DisplayName="Relic Hunter" Tile="Creatures/Prickle_Pig_INV.png" />
-      <subtype Name="Greybeard" Foreground="w" DetailColor="y" Tile="Creatures/Prickle_Pig_INV.png" />
-      <subtype Name="Gunslinger" Foreground="K" DetailColor="w" Tile="Creatures/Prickle_Pig_Shadow.png" />
-      <subtype Name="Marauder" Foreground="K" DetailColor="r" DisplayName="Imposter" Tile="Creatures/Prickle_Pig_Shadow.png" />
-      <subtype Name="Pilgrim" Foreground="w" DetailColor="C" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Apostle" Foreground="y" DetailColor="m" DisplayName="Rose" Tile="Creatures/Prickle_Pig_Rose_INV.png" />
+      <subtype Name="Arconaut" Foreground="y" DetailColor="b" DisplayName="Relic Hunter" Tile="Creatures/Prickle_Pig_Burrowing_INV.png" />
+      <subtype Name="Greybeard" Foreground="y" DetailColor="c" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Gunslinger" Foreground="K" DetailColor="r" DisplayName="Imposter" Tile="Creatures/Prickle_Pig_Shadow.png" />
+      <subtype Name="Marauder" Foreground="Y" DetailColor="R" DisplayName="Warrior" Tile="Creatures/Prickle_Pig_Burrowing_INV.png" />
+      <subtype Name="Pilgrim" Foreground="y" DetailColor="C" Tile="Creatures/Prickle_Pig_Burrowing_INV.png" />
       <subtype Name="Nomad" Foreground="w" DetailColor="W" DisplayName="Roamer" Tile="Creatures/Prickle_Pig_INV.png" />
-      <subtype Name="Scholar" Foreground="w" DetailColor="C" Tile="Creatures/Prickle_Pig_INV.png" />
-      <subtype Name="Tinker" Foreground="C" DetailColor="b" DisplayName="Turn-Coat" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Scholar" Foreground="w" DetailColor="C" Tile="Creatures/Prickle_Pig_Tails_INV.png" />
+      <subtype Name="Tinker" Foreground="y" DetailColor="W" DisplayName="Mechanic" Tile="Creatures/Prickle_Pig_Tails_INV.png" />
       <subtype Name="Warden" Foreground="w" DetailColor="B" DisplayName="Defender" Tile="Creatures/Prickle_Pig_INV.png" />
       <subtype Name="Water Merchant" Foreground="K" DetailColor="B" Tile="Creatures/Prickle_Pig_Shadow.png" />
-      <subtype Name="Watervine Farmer" Foreground="w" DetailColor="g" Tile="Creatures/Prickle_Pig_INV.png" />
+      <subtype Name="Watervine Farmer" Foreground="y" DetailColor="g" Tile="Creatures/Prickle_Pig_Rose_INV.png" />
     </subtypes>
     <progression>
       <unit Name="Start" Level="1">

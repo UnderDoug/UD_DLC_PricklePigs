@@ -131,7 +131,7 @@
   <object Name="UD Burrowing Prickle Pig" Inherits="Base_UD_PricklePig">
 		<!-- TileColor is white pixels, DetailColor is black pixels -->
 		<part Name="Render" DisplayName="burrowing prickle pig"
-          RenderString="x" Tile="Creatures/Prickle_Pig.png" 
+          RenderString="x" Tile="Creatures/Prickle_Pig_Burrowing.png" 
           ColorString="&amp;R" TileColor="&amp;R" DetailColor="Y" />
 		<part Name="Description" Short="A small stout spheroid =verb:scratch:afterpronoun= around =pronouns.possessive= surroundings seemingly searching for something... {{G|valuable}}. Possessed of =pronouns.reflexive=, =pronouns.subjective= =verb:pay:afterpronoun= little mind to would-be threats, unless, of course, they would serve as a perfect opportunity to show off =pronouns.possessive= {{R|martial}} {{Y|prowess}}." />
 		<mutation Entry="Quills" Level="6" />
