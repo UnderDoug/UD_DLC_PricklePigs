@@ -18,8 +18,8 @@
       <table Chance="35" Name="UD_Prickle Headgear 2" />
       <table Chance="35" Name="UD_Prickle Cloak 2" />
       <table Chance="15,15" Name="UD_Prickle Melee Weapon 2" />
-      <table Chance="35,25,5,5,5" Name="UD_Prickle Junk 1" />
-      <table Chance="5,5"  Name="UD_Prickle Junk 2"/>
+      <table Chance="15,10,5,5,5" Name="UD_Prickle Junk 1" />
+      <table Chance="5"  Name="UD_Prickle Junk 2"/>
     </group>
   </population>
   
@@ -40,7 +40,7 @@
       <table Chance="35" Name="UD_Prickle Headgear 6" />
       <table Chance="35" Name="UD_Prickle Cloak 5" />
       <table Chance="15,15" Name="UD_Prickle Melee Weapon 6" />
-      <table Chance="35,25,5,5,5" Name="UD_Prickle Junk 5" />
+      <table Chance="25,15,10,5,5" Name="UD_Prickle Junk 5" />
       <table Chance="5,5"  Name="UD_Prickle Junk 6"/>
     </group>
   </population>
