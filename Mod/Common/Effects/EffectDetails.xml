@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<templates Encoding="utf-8">
+  <template ID="Effect.UD_Fast.Details">
+    <p>You've Gotta. Go. {{B|Fast}}.</p>
+    <p><stat Name="MoveSpeedBonus" Filters="signed" /> Move Speed</p>
+    <p><stat Name="SpeedBonus" Filters="signed" /> Quickness</p>
+    <switch Name="Boosted">
+      <case Value="false" />
+      <default>
+        <p>You're a real {{B|ball}} of energy.</p>
+      </default>
+    </switch>
+  </template>
+</templates>

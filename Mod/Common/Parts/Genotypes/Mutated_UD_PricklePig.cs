@@ -5,6 +5,7 @@ using XRL.CharacterBuilds.Qud;
 
 namespace XRL.World.Parts.Genotype
 {
+    [Serializable]
     public class Mutated_UD_PricklePig : MutatedAnimal
     {
         public int StartWithGoldRings => Entry.Properties.GetInteger(nameof(StartWithGoldRings), 0);

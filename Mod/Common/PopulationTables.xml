@@ -19,7 +19,8 @@
       <table Chance="35" Name="UD_Prickle Cloak 2" />
       <table Chance="15,15" Name="UD_Prickle Melee Weapon 2" />
       <table Chance="15,10,5,5,5" Name="UD_Prickle Junk 1" />
-      <table Chance="5"  Name="UD_Prickle Junk 2"/>
+      <table Chance="5" Name="UD_Prickle Junk 2"/>
+      <table Chance="75" Name="UD HotHound Possibly w MeatSauce"/>
     </group>
   </population>
   
@@ -30,7 +31,7 @@
       <table Chance="35" Name="UD_Prickle Headgear 4" />
       <table Chance="35" Name="UD_Prickle Cloak 4" />
       <table Chance="55,35,25,5,5,5" Name="UD_Prickle Junk 3" />
-      <table Chance="5,5,5"  Name="UD_Prickle Junk 4"/>
+      <table Chance="5,5,5" Name="UD_Prickle Junk 4"/>
     </group>
   </population>
   
@@ -41,7 +42,8 @@
       <table Chance="35" Name="UD_Prickle Cloak 5" />
       <table Chance="15,15" Name="UD_Prickle Melee Weapon 6" />
       <table Chance="25,15,10,5,5" Name="UD_Prickle Junk 5" />
-      <table Chance="5,5"  Name="UD_Prickle Junk 6"/>
+      <table Chance="5,5" Name="UD_Prickle Junk 6"/>
+      <table Number="1" Name="UD HotHound Maybe w MeatSauce"/>
     </group>
   </population>
   
@@ -52,7 +54,8 @@
       <table Chance="35" Name="UD_Prickle Cloak 5" />
       <table Chance="15,15" Name="UD_Prickle Melee Weapon 8" />
       <table Chance="35,25,5,5,5" Name="UD_Prickle Junk 7" />
-      <table Chance="5,5"  Name="UD_Prickle Junk 8"/>
+      <table Chance="5,5" Name="UD_Prickle Junk 8"/>
+      <table Number="1" Name="UD HotHound Likely w MeatSauce"/>
     </group>
   </population>
 
@@ -75,6 +78,34 @@
 
   <population Name="UD Heaps of Gold Rings">
     <object Number="3d3+3" Blueprint="UD Gold Ring" />
+  </population>
+
+  <population Name="UD HotHound Possibly w MeatSauce">
+    <group Name="Items" Style="pickone">
+      <object Weight="99" Number="1" Blueprint="UD_HotHound" />
+      <object Weight="1" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
+    </group>
+  </population>
+
+  <population Name="UD HotHound Rarely w MeatSauce">
+    <group Name="Items" Style="pickone">
+      <object Weight="80" Number="1" Blueprint="UD_HotHound" />
+      <object Weight="20" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
+    </group>
+  </population>
+
+  <population Name="UD HotHound Maybe w MeatSauce">
+    <group Name="Items" Style="pickone">
+      <object Weight="50" Number="1" Blueprint="UD_HotHound" />
+      <object Weight="50" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
+    </group>
+  </population>
+
+  <population Name="UD HotHound Likely w MeatSauce">
+    <group Name="Items" Style="pickone">
+      <object Weight="25" Number="1" Blueprint="UD_HotHound" />
+      <object Weight="75" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
+    </group>
   </population>
   
   <!-- 
@@ -128,6 +159,54 @@
   <population Name="Trinkets 8">
     <group Name="Items" Style="pickone" Load="Merge">
       <object Weight="35" Number="1" Blueprint="UD Gold Ring" />
+    </group>
+  </population>
+
+  <population Name="Food 1" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="1" Number="1" Blueprint="UD_HotHound" />
+    </group>
+  </population>
+
+  <population Name="Food 2" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="10" Number="1" Blueprint="UD_HotHound" />
+    </group>
+  </population>
+
+  <population Name="Food 3" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="20" Number="1" Blueprint="UD_HotHound" />
+    </group>
+  </population>
+
+  <population Name="Food 4" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="5" Number="1" Blueprint="UD_HotHound" />
+    </group>
+  </population>
+
+  <population Name="Food 5" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="10" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
+    </group>
+  </population>
+
+  <population Name="Food 6" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="5" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
+    </group>
+  </population>
+
+  <population Name="Food 7" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="1" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
+    </group>
+  </population>
+
+  <population Name="Food 8" Load="Merge">
+    <group Name="Items" Style="pickone" Load="Merge">
+      <object Weight="1" Number="1" Blueprint="UD_HotHound_w_ChunkySauce" />
     </group>
   </population>
   

@@ -1,18 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <objects Encoding="utf-8">
-    <object Name="UD_HotHound" Inherits="Food">
-        <part Name="Render" DisplayName="{{r|hot-hound}}" Tile="Items/hothound.png" RenderString="%" RenderLayer="5" ColorString="&amp;r" DetailColor="w" />
-        <part Name="Food" Thirst="1000" Message="The weird sausage renews your strength." />
-        <part Name="Physics" Weight="0" />
-        <part Name="Commerce" Value="20" />
-        <part Name="Description" Short="A miscellaney of ground material was packed, extruded, and tucked into a split and toasted loaf; the yeast-artisans' handiwork absorbs the dripping grease. It's stamped with blackened marks from some culinary implement." />
-    </object>
+  <object Name="UD_HotHound" Inherits="Food">
+    <part Name="Render" DisplayName="{{r|hot}}-{{w|hound}}"
+          Tile="Items/hothound.png" RenderString="%" RenderLayer="5"
+          ColorString="&amp;r" DetailColor="w" />
+    <part Name="Food" Thirst="1000" Message="The weird textures put a {{B|pep}} in your step." />
+    <part Name="Physics" Weight="0" />
+    <part Name="Commerce" Value="20" />
+    <part Name="UD_FastOnEat" />
+    <part Name="Description" Short="A miscellaney of ground material was packed, extruded, and tucked into a split and toasted loaf; the yeast-artisans' handiwork absorbs the dripping grease. It's stamped with blackened marks from some culinary implement." />
+  </object>
 
-    <object Name="UD_HotHound_w_MeatSauce" Inherits="UD_HotHound">
-        <part Name="Render" DisplayName="{{r|hot-hound with meat sauce}}" Tile="Items/hothound_meatsauce.png" />
-        <part Name="Physics" Weight="1" />
-        <part Name="Commerce" Value="50" />
-        <part Name="Description" Short="A miscellaney of ground material was packed, extruded, and tucked into a split and toasted loaf; the yeast-artisans' handiwork absorbs the dripping grease, and a warm and chunky sauce occludes. It's particularly sought-after by those who go {{B|fast}}." />
-    </object>
+  <object Name="UD_HotHound_w_ChunkySauce" Inherits="UD_HotHound">
+    <part Name="Render" DisplayName="{{r|hot}}-{{w|hound}} with {{lah|chunky sauce}}" Tile="Items/hothound_chunkysauce.png" />
+    <part Name="Food" Message="The {{lah|chunky sauce}} has a serious {{B|kick}}!" />
+    <part Name="Physics" Weight="1" />
+    <part Name="Commerce" Value="50" />
+    <part Name="UD_FastOnEat" Boosted="true" />
+    <part Name="Description" Short="A miscellaney of ground material was packed, extruded, and tucked into a split and toasted loaf; the yeast-artisans' handiwork absorbs the dripping grease, and a warm and chunky sauce occludes. It's particularly sought-after by those who go {{B|fast}}." />
+  </object>
 </objects>
 

@@ -13,7 +13,4 @@
     <EmbeddedResource Remove="obj\**" />
     <None Remove="obj\**" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Mod\Textures\" />
-  </ItemGroup>
 </Project>

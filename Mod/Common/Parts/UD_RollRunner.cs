@@ -6,6 +6,7 @@ using XRL.World.Effects;
 
 namespace XRL.World.Parts
 {
+    [Serializable]
     public class UD_RollRunner : IScribedPart
     {
         protected static readonly string PRICKLE_PIG_BALL_TILE = "Creatures/Prickle_Pig_Ball_";
@@ -61,7 +62,7 @@ namespace XRL.World.Parts
         public override void FinalizeRead(SerializationReader Reader)
         {
             base.FinalizeRead(Reader);
-            ParentObject.TryGetEffect<Running>(out Rolling);
+            ParentObject.TryGetEffect(out Rolling);
         }
 
         public override void Remove()
@@ -79,7 +80,7 @@ namespace XRL.World.Parts
         public override void TurnTick(long TimeTick, int Amount)
         {
             if (Rolling != null
-                && !ParentObject.TryGetEffect<Running>(out Rolling))
+                && !ParentObject.TryGetEffect(out Rolling))
                 Rolling = null;
 
             base.TurnTick(TimeTick, Amount);
@@ -133,7 +134,7 @@ namespace XRL.World.Parts
         public override bool FireEvent(Event E)
         {
             if (E.ID == "ApplyRunning")
-                E.TryGetParameter<Running>("Effect", out Rolling);
+                E.TryGetParameter("Effect", out Rolling);
             
             return base.FireEvent(E);
         }
@@ -145,7 +146,7 @@ namespace XRL.World.Parts
                 && !E.Alt
                 && E.Visible
                 && CheckRenderContext(E))
-                E.Tile = GetAnimationFrame(XRL.Core.XRLCore.GetCurrentFrameAtFPS(60) + ParentObject.BaseID, InvertedRollerAnimation);
+                E.Tile = GetAnimationFrame(Core.XRLCore.GetCurrentFrameAtFPS(60) + ParentObject.BaseID, InvertedRollerAnimation);
                 
             return base.Render(E);
         }
