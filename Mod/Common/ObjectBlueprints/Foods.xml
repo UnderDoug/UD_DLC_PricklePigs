@@ -5,13 +5,14 @@
         <part Name="Food" Thirst="1000" Message="The weird sausage renews your strength." />
         <part Name="Physics" Weight="0" />
         <part Name="Commerce" Value="20" />
-        <part Name="Description" Short="Thin and ancient paper, a palimpsest of grease, wraps the split and toasted length of bread. A sausage of inscrutable origin is nestled within. It's stamped with blackened marks from some culinary implement." />
+        <part Name="Description" Short="A miscellaney of ground material was packed, extruded, and tucked into a split and toasted loaf; the yeast-artisans' handiwork absorbs the dripping grease. It's stamped with blackened marks from some culinary implement." />
     </object>
 
     <object Name="UD_HotHound_w_MeatSauce" Inherits="UD_HotHound">
         <part Name="Render" DisplayName="{{r|hot-hound with meat sauce}}" Tile="Items/hothound_meatsauce.png" />
         <part Name="Physics" Weight="1" />
         <part Name="Commerce" Value="50" />
-        <part Name="Description" Short="Thin and ancient paper, a palimpsest of grease, wraps the split and toasted length of bread. A sausage of inscrutable origin is nestled within; a warm and meaty sauce occludes. It's particularly sought-after by those who go {{B|fast}}." />
+        <part Name="Description" Short="A miscellaney of ground material was packed, extruded, and tucked into a split and toasted loaf; the yeast-artisans' handiwork absorbs the dripping grease, and a warm and chunky sauce occludes. It's particularly sought-after by those who go {{B|fast}}." />
     </object>
 </objects>
+
