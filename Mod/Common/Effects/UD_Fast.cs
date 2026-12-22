@@ -9,6 +9,7 @@ using XRL.World.Parts;
 
 namespace XRL.World.Effects
 {
+    [Serializable]
     public class UD_Fast : IScribedEffect
     {
         public static readonly int BaseDuration = 600;
@@ -21,11 +22,12 @@ namespace XRL.World.Effects
         public StatisticBlueprint SpeedStatBlueprint => Statistic.RequireBlueprint("Speed");
 
         public bool Boosted;
-        private int RemainingBoosted;
+        private int AdditionalNonBoostedDuration;
 
         private readonly IPart SupportPart = new();
 
-        public override string ApplySound => "Sounds/Missile/Fires/Rifles/sfx_missile_spaserRifle_fire";
+        private bool DoApplySound = true;
+        public override string ApplySound => DoApplySound ? "Sounds/Missile/Fires/Rifles/sfx_missile_spaserRifle_fire" : null;
 
         public override EffectType Type
             => EffectType.Metabolic
@@ -40,15 +42,34 @@ namespace XRL.World.Effects
             Duration = BaseDuration;
         }
 
-        public UD_Fast(bool Boosted)
+        public UD_Fast(bool Boosted, int? Duration = null)
             : this()
         {
             this.Boosted = Boosted;
             if (Boosted)
-            {
-                DisplayName = BoostedDisplayName;
-                Duration = BoostedDuration;
-            }
+                BecomeBoosted();
+            if (Duration.HasValue)
+                this.Duration = Duration.GetValueOrDefault();
+        }
+
+        public UD_Fast(UD_Fast Source)
+            : this(Boosted: false, Source.AdditionalNonBoostedDuration)
+        {
+            DoApplySound = false;
+        }
+
+        public override void Write(GameObject Basis, SerializationWriter Writer)
+        {
+            base.Write(Basis, Writer);
+            Writer.WriteOptimized(AdditionalNonBoostedDuration);
+            Writer.Write(DoApplySound);
+        }
+
+        public override void Read(GameObject Basis, SerializationReader Reader)
+        {
+            base.Read(Basis, Reader);
+            AdditionalNonBoostedDuration = Reader.ReadOptimizedInt32();
+            DoApplySound = Reader.ReadBoolean();
         }
 
         public override bool SameAs(Effect FX)
@@ -73,21 +94,18 @@ namespace XRL.World.Effects
             if (!ApplyEffectEvent.Check(Object, nameof(UD_Fast), this))
                 return false;
 
-            if (!Object.TryGetEffect(out UD_Fast fastEffect))
-                return base.Apply(Object);
-
-            if (fastEffect.Boosted && !Boosted)
-                RemainingBoosted = fastEffect.Duration;
-
-            fastEffect.Duration = Boosted ? BoostedDuration : BaseDuration ;
-            fastEffect.DisplayName = Boosted ? BoostedDisplayName : BaseDisplayName;
-            if (Boosted)
+            if (Object.TryGetEffect(out UD_Fast fastEffect))
             {
-                Object.RequirePart<UD_RollRunner>();
-                Run.SyncAbility(Object);
+                if (fastEffect.Boosted
+                    && !Boosted)
+                {
+                    AdditionalNonBoostedDuration = Math.Clamp((Duration - fastEffect.Duration) + fastEffect.AdditionalNonBoostedDuration, 0, Math.Max(0, BaseDuration - fastEffect.Duration));
+                    BecomeBoosted(fastEffect.Duration);
+                    fastEffect.AdditionalNonBoostedDuration = 0;
+                }
+                Object.RemoveEffect(fastEffect);
             }
-
-            return false;
+            return base.Apply(Object);
         }
 
         public override void Applied(GameObject Object)
@@ -106,6 +124,10 @@ namespace XRL.World.Effects
             base.Remove(Object);
             StatShifter.RemoveStatShifts();
             NeedPartSupportEvent.Send(Object, nameof(UD_RollRunner), SupportPart);
+
+            if (AdditionalNonBoostedDuration <= 0
+                || Object.ApplyEffect(new UD_Fast(this), SkipApply: true))
+                Object.EmitMessage($"=subject.t= =subject.verb:feel= a little sluggish and =subject.verb:slow= down a bit.", Color: "w");
         }
 
         public override void CollectStats(StatCollector Stats)
@@ -114,6 +136,13 @@ namespace XRL.World.Effects
             Stats.Set($"{Statistics.MoveSpeed.Name}Bonus", -StatShifter.Get(Statistics.MoveSpeed, GetBoostAmount()));
             Stats.Set($"{Statistics.Quickness.Name}Bonus", StatShifter.Get(Statistics.Quickness, GetBoostAmount()));
             Stats.Set(nameof(Boosted), Boosted);
+        }
+
+        private void BecomeBoosted(int? Duration = null)
+        {
+            Boosted = true;
+            DisplayName = BoostedDisplayName;
+            this.Duration = Duration ?? BoostedDuration;
         }
 
         public int GetBoostAmount()
@@ -127,31 +156,10 @@ namespace XRL.World.Effects
             StatShifter.SetStatShift(Statistics.MoveSpeed.Name, -GetBoostAmount());
         }
 
-        public void CheckRemaining()
-        {
-            if (Boosted
-                && RemainingBoosted <= 0)
-            {
-                RemainingBoosted = 0;
-                Boosted = false;
-
-                string key = $"{nameof(Effect)}.{nameof(UD_Fast)}.Details";
-                if (TemplateFactory.Repository.ContainsKey(key))
-                    TemplateFactory.Repository.Remove(key);
-
-                ApplyBoost();
-                DisplayName = BaseDisplayName;
-                NeedPartSupportEvent.Send(Object, nameof(UD_RollRunner), SupportPart);
-
-                if (!RemoveSound.IsNullOrEmpty())
-                    Object.PlayWorldSound(RemoveSound);
-                Object.EmitMessage($"=subject.t= =subject.verb:feel= a little sluggish and =subject.verb:slow= down a bit.", Color: "w");
-            }
-        }
-
         public override bool WantEvent(int ID, int Cascade)
             => base.WantEvent(ID, Cascade)
             || ID == PartSupportEvent.ID
+            || ID == GetDebugInternalsEvent.ID
             ;
 
         public override bool HandleEvent(PartSupportEvent E)
@@ -160,28 +168,10 @@ namespace XRL.World.Effects
             && base.HandleEvent(E)
             ;
 
-        public override bool HandleEvent(ZoneThawedEvent E)
+        public override bool HandleEvent(GetDebugInternalsEvent E)
         {
-            if (UseThawEventToUpdateDuration()
-                && E.TicksFrozen > 0)
-            {
-                if (E.TicksFrozen > RemainingBoosted)
-                    RemainingBoosted = 0;
-                else
-                    RemainingBoosted -= (int)E.TicksFrozen;
-            }
-
-            return base.HandleEvent(E);
-        }
-
-        public override bool HandleEvent(BeforeBeginTakeActionEvent E)
-        {
-            if (UseStandardDurationCountdown()
-                && Object?.Brain != null
-                && RemainingBoosted > 0
-                && RemainingBoosted != 9999)
-                RemainingBoosted--;
-
+            E.AddEntry(this, nameof(Boosted), Boosted);
+            E.AddEntry(this, nameof(AdditionalNonBoostedDuration), AdditionalNonBoostedDuration);
             return base.HandleEvent(E);
         }
     }

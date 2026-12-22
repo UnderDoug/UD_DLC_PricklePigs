@@ -25,5 +25,21 @@ namespace UD_DLC_PricklePigs.Mod
                 return false;
             }
         }
+
+        [WishCommand("gimme da dawgs")]
+        public static bool GimmeDaDawgsWish()
+        {
+            try
+            {
+                The.Player.ReceiveObject("UD_HotHound", 5, BonusModChance: 0, SetModNumber: 0);
+                The.Player.ReceiveObject("UD_HotHound_w_Sauce", 5, BonusModChance: 0, SetModNumber: 0);
+                return true;
+            }
+            catch (Exception x)
+            {
+                ModManager.GetMod(typeof(Wishes).Assembly).Error($"{nameof(GimmeDaDawgsWish)} failed: {x}");
+                return false;
+            }
+        }
     }
 }
