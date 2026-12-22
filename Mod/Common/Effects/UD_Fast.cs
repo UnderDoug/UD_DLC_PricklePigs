@@ -29,6 +29,8 @@ namespace XRL.World.Effects
         private bool DoApplySound = true;
         public override string ApplySound => DoApplySound ? "Sounds/Missile/Fires/Rifles/sfx_missile_spaserRifle_fire" : null;
 
+        private bool SuppressRemoveMessage;
+
         public override EffectType Type
             => EffectType.Metabolic
             | EffectType.Minor
@@ -103,6 +105,9 @@ namespace XRL.World.Effects
                     BecomeBoosted(fastEffect.Duration);
                     fastEffect.AdditionalNonBoostedDuration = 0;
                 }
+                if (Boosted)
+                    fastEffect.SuppressRemoveMessage = true;
+
                 Object.RemoveEffect(fastEffect);
             }
             return base.Apply(Object);
@@ -125,9 +130,12 @@ namespace XRL.World.Effects
             StatShifter.RemoveStatShifts();
             NeedPartSupportEvent.Send(Object, nameof(UD_RollRunner), SupportPart);
 
-            if (AdditionalNonBoostedDuration <= 0
-                || Object.ApplyEffect(new UD_Fast(this), SkipApply: true))
-                Object.EmitMessage($"=subject.t= =subject.verb:feel= a little sluggish and =subject.verb:slow= down a bit.", Color: "w");
+            if (!SuppressRemoveMessage)
+            {
+                if (AdditionalNonBoostedDuration <= 0
+                    || Object.ApplyEffect(new UD_Fast(this), SkipApply: true))
+                    Object.EmitMessage($"=subject.t= =subject.verb:feel= a little sluggish and =subject.verb:slow= down a bit.", Color: "w");
+            }
         }
 
         public override void CollectStats(StatCollector Stats)

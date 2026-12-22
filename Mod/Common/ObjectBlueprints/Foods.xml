@@ -4,7 +4,7 @@
     <part Name="Render" DisplayName="{{r|hot}}-{{w|hound}}"
           Tile="Items/hothound.png" RenderString="%" RenderLayer="5"
           ColorString="&amp;r" DetailColor="w" />
-    <part Name="Food" Thirst="1000" Message="The weird textures put a {{B|pep}} in your step." />
+    <part Name="Food" Message="The weird textures put a {{B|pep}} in your step." />
     <part Name="Physics" Weight="0" />
     <part Name="Commerce" Value="20" />
     <part Name="UD_FastOnEat" />
