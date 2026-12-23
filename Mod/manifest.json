@@ -9,12 +9,12 @@
     "Directories": [
         {
             "Paths": [ "/Common/", "/Textures/" ],
-            "Build": "^2.0.213.3"
+            "Build": ">=2.0.213.3"
         },
         {
             "Paths": [ "/UDEC_DLC_RuinsWilds/" ],
             "Dependencies": {
-                "UDEC_DLC_RuinsWilds": "^0.0.*"
+                "UDEC_DLC_RuinsWilds": ">=0.0.1"
             }
         }
     ]
