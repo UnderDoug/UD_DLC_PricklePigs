@@ -14,7 +14,7 @@
         {
             "Paths": [ "/UDEC_DLC_RuinsWilds/" ],
             "Dependencies": {
-                "UDEC_DLC_RuinsWilds": "^0.0.1"
+                "UDEC_DLC_RuinsWilds": "^0.0.*"
             }
         }
     ]
