@@ -19,7 +19,7 @@
             "Build": ">=2.0.213.3",
             "Dependencies": {
                 "Diaspora": "*",
-                "UDEC_DLC_RuinsWilds": ">=0.0.1"
+                "UDEC_DLC_RuinsWilds": ">=0.1.0"
             }
         }
     ]
